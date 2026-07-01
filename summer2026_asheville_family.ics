@@ -1,0 +1,700 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Summer 2026 Asheville Family Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:☀️ Summer 2026 – Asheville Family Adventure
+X-WR-CALDESC:July & August 2026 toddler and family activity calendar for Asheville NC. Color-coded by tier: Free/APR, Paid Venues, Community Events, Day Trips.
+X-WR-TIMEZONE:America/New_York
+
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260701T100000
+DTEND;TZID=America/New_York:20260701T130000
+SUMMARY:🏠 [TIER 2 PAID] Mountain Play Lodge – Arden
+DESCRIPTION:Indoor themed playhouses\, massive slides\, mini-town roleplay. Perfect for ages 0–7.\n\n📍 3389 Hendersonville Rd\, Arden NC\n🔗 mountainplaylodge.com\n💰 Paid admission\n\n🧲 At Home later: Tape Roadways on the floor!\n💜 Mom Wellness: Favorite song with eyes closed
+LOCATION:3389 Hendersonville Rd\, Arden\, NC 28704
+URL:https://mountainplaylodge.com
+CATEGORIES:PAID VENUE
+COLOR:ORANGE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260702T100000
+DTEND;TZID=America/New_York:20260702T120000
+SUMMARY:🌳 [APR FREE] Toddler Takeover – Check AVLREC.com for park!
+DESCRIPTION:APR Toddler Takeover – organized play stations at a rotating city park. Designed for ages 2–5.\n\n⚠️ CHECK LOCATION: Rotates parks each week. Find today's park at AVLREC.com or call 828-259-5800\n🔗 avlrec.com\n💰 FREE\n\n🧪 At Home: Sink or Float experiment\n💜 Mom: 5 mins fresh air outside
+LOCATION:Check AVLREC.com for today's park location\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260703T100000
+DTEND;TZID=America/New_York:20260703T120000
+SUMMARY:💧 [FREE] Splasheville Splash Pad – Pack Square Park
+DESCRIPTION:Free public splash pad in the heart of downtown Asheville.\n\n📍 Pack Square Park\, Downtown Asheville\n⏰ Open 9am–8:30pm daily\n💰 FREE\n🔗 ashevillenc.gov/parks\n\n👙 Bring: Towels\, sunscreen\, snacks\, change of clothes\n\n🎨 At Home: Patriotic Fingerpainting\n💜 Mom: Write down one gratitude
+LOCATION:Pack Square Park\, Asheville\, NC 28801
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:COMMUNITY FREE
+COLOR:CYAN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260704T100000
+DTEND;TZID=America/New_York:20260704T220000
+SUMMARY:🇺🇸 [FAMILY] Fourth of July + Fireworks – Downtown Asheville
+DESCRIPTION:Independence Day Block Party in downtown Asheville.\n\nFireworks after dark!\n\n📍 Downtown Asheville\n💰 FREE\n\n🎆 REST DAY – Celebrate as a family! Fireworks tonight 🎇
+LOCATION:Downtown Asheville\, NC
+CATEGORIES:COMMUNITY FREE
+COLOR:RED
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260705T100000
+DTEND;TZID=America/New_York:20260705T140000
+SUMMARY:🏊 [TIER 4 DAY TRIP] Lake Powhatan Swimming Beach
+DESCRIPTION:Beautiful sandy beach with lifeguard on duty in Bent Creek Experimental Forest.\n\n📍 Bent Creek Experimental Forest\, off NC-191\n💰 Small recreation fee\n🔗 fs.usda.gov (search Lake Powhatan)\n\n👙 Bring: Water shoes\, towels\, sunscreen\, packed lunch\, life jackets for littles\n\n🎨 At Home: Shaving Cream Art\n💜 Mom: Legs up the wall (5 mins)
+LOCATION:Bent Creek Experimental Forest\, Asheville\, NC 28806
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260706T100000
+DTEND;TZID=America/New_York:20260706T120000
+SUMMARY:🛝 [FREE] Jake Rusher Park – Fully Fenced Playground
+DESCRIPTION:Fully fenced toddler playground – great for kids who like to run!\n\n📍 Asheville\, NC (check city park maps for exact address)\n💰 FREE\n🔗 ashevillenc.gov/parks\n\n🎨 At Home: Q-Tip Painting\n💜 Mom: 5 deep breaths before leaving the house
+LOCATION:Jake Rusher Park\, Asheville\, NC
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260707T100000
+DTEND;TZID=America/New_York:20260707T120000
+SUMMARY:💦 [APR FREE] Summer Splash Water Day – Inflatable Slides!
+DESCRIPTION:APR Summer Splash Water Day – inflatable water slides + sprinklers!\n\n⚠️ CHECK LOCATION: Rotates between Shiloh\, Grant\, or Malvern Hills Community Centers\n🔗 avlrec.com\n💰 FREE\n☎️ 828-259-5800\n\n👙 Wear swimsuits! Bring towels + sunscreen\n\n🔬 At Home: Magic Milk experiment\n💜 Mom: 5-min brain dump journal
+LOCATION:Check AVLREC.com for today's center\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260708T100000
+DTEND;TZID=America/New_York:20260708T140000
+SUMMARY:🧪 [TIER 2 PAID] Hands On! Children's Museum – Hendersonville
+DESCRIPTION:Worth the 30-min drive! Massive LEGO ramp\, pretend grocery store\, water table\, and STEM exhibits designed for kids 0–10.\n\n📍 318 N Main St\, Hendersonville\, NC 28792\n💰 Paid admission\n🔗 handsonwnc.org\n\n🦕 At Home: Fossil Stamping with air-dry clay\n💜 Mom: Herbal tea in silence after bedtime
+LOCATION:318 N Main St\, Hendersonville\, NC 28792
+URL:https://handsonwnc.org
+CATEGORIES:PAID VENUE
+COLOR:ORANGE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260709T100000
+DTEND;TZID=America/New_York:20260709T120000
+SUMMARY:✂️ [APR FREE] Crafty Kids Session – Grant Southside Center + APR Ice Cream Social!
+DESCRIPTION:APR Crafty Kids – guided art projects for toddlers.\n\n📍 Grant Southside Center\, 575 Livingston St (or check AVLREC.com)\n🔗 avlrec.com\n💰 FREE\n☎️ 828-259-5800\n\n🍦 BONUS: APR "What's the Scoop?" Ice Cream Social also today!\n\n🔭 At Home: Tube Binoculars craft\n💜 Mom: Progressive muscle relaxation this evening
+LOCATION:Grant Southside Center\, 575 Livingston St\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260710T190000
+DTEND;TZID=America/New_York:20260710T210000
+SUMMARY:🥁 [FREE] Asheville Drum Circle + APR Movies in the Park + WNC Brews & Bears!
+DESCRIPTION:THREE things happening tonight!\n\n🥁 DRUM CIRCLE: Pritchard Park\, downtown Asheville · Every Friday at dusk · FREE! Bring a blanket to sit on.\n🎬 MOVIES IN THE PARK: Pack Square Park · Free outdoor movie · Bring blankets + snacks!\n🐻 WNC NATURE CENTER Brews & Bears: 75 Gashes Creek Rd · 5:30–8pm · Wildlife\, live music\, food trucks\, bear enrichment! · Tickets at wildwnc.org\n\n🌈 At Home earlier: Color Sorting\n💜 Mom: Mindful hand moisturizing
+LOCATION:Pritchard Park\, Asheville\, NC 28801
+URL:https://www.ashevilledrumcircle.com
+CATEGORIES:COMMUNITY FREE
+COLOR:CYAN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260711T090000
+DTEND;TZID=America/New_York:20260711T140000
+SUMMARY:🏞️ [TIER 4] Hooker Falls – DuPont State Forest + The Big Crafty!
+DESCRIPTION:Short 0.7mi hike to a beautiful waterfall with a safe swimming hole below – great for toddlers!\n\n📍 DuPont State Recreational Forest · Cedar Rock/Hooker Falls trailhead\n💰 FREE\n🔗 dupontstaterecrationalforest.com\n\n🛍️ ALSO: The Big Crafty at Harrah's Cherokee Center today & tomorrow (free Sunday entry)\n\n🎨 Car snack activity: Sticker sheets!
+LOCATION:DuPont State Recreational Forest\, Cedar Rock Rd\, Brevard\, NC 28712
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260712T090000
+DTEND;TZID=America/New_York:20260712T150000
+SUMMARY:🏔️ [TIER 4] Walker Falls & Big Ivy Creek ⛪ VBS STARTS Trinity Baptist!
+DESCRIPTION:Beautiful wading spot near Burnsville – flat rocks perfect for toddler play!\n\n📍 Big Ivy area\, Barnardsville area · ~45 min north of Asheville\n💰 FREE\n🔗 romanticasheville.com/walker-falls\n\n⛪ VBS STARTS TODAY: Trinity Baptist Church "Junkyard Redemption" · July 12–17\n   PreK4 through rising 7th grade · tbcasheville.org\n\n🎪 The Big Crafty FREE entry today at Harrah's Cherokee Center\n\n🧊 At Home: Kinetic Sand bin\n💜 Mom: Lemon water morning ritual
+LOCATION:Big Ivy Road\, Barnardsville\, NC 28709
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260713T100000
+DTEND;TZID=America/New_York:20260713T120000
+SUMMARY:🎡 [APR FREE] Park Hop Adventures
+DESCRIPTION:APR mobile toddler play! Travels to different city parks with activities and play stations.\n\n⚠️ CHECK LOCATION: Rotating parks – confirm at AVLREC.com or call 828-259-5800\n💰 FREE · Ages 2–5\n\n🖼️ At Home: Tissue Paper Collage\n💜 Mom: 10-min guided meditation (try Insight Timer app)
+LOCATION:Check AVLREC.com for today's park\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260714T100000
+DTEND;TZID=America/New_York:20260714T120000
+SUMMARY:🎠 [FREE] Tempie Avery Montford Center Playground
+DESCRIPTION:Shaded playground at the Montford Community Center with a beautiful garden nearby.\n\n📍 34 Pearson Dr\, Asheville\, NC 28801\n💰 FREE\n🔗 ashevillenc.gov/parks\n\n💧 At Home: Water Bead Sensory Bin\n💜 Mom: Roll feet on tennis ball (3 mins each foot)
+LOCATION:34 Pearson Dr\, Asheville\, NC 28801
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260715T100000
+DTEND;TZID=America/New_York:20260715T120000
+SUMMARY:🦘 [TIER 2 PAID] Launch Trampoline Park – Toddler Time!
+DESCRIPTION:Dedicated "Toddler Time" morning session – big kids are NOT allowed on the courts during this time!\n\n📍 247 Expo Center Dr\, near Asheville Outlets\n💰 Paid – check launchtrampoline.com for pricing\n🔗 launchtrampoline.com\n⏰ Toddler Time is AM hours – call ahead to confirm schedule\n\n🚢 At Home: Foil Boats in the tub\n💜 Mom: Read 5 pages of a real book
+LOCATION:247 Expo Center Dr\, Asheville\, NC 28806
+URL:https://launchtrampoline.com
+CATEGORIES:PAID VENUE
+COLOR:ORANGE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260716T100000
+DTEND;TZID=America/New_York:20260716T120000
+SUMMARY:🌿 [FREE] Kenilworth Park Playground
+DESCRIPTION:Quiet neighborhood park with toddler-friendly playground\, open field for running\, and shaded seating areas.\n\n📍 Kenilworth neighborhood\, Asheville\, NC\n💰 FREE\n🔗 ashevillenc.gov/parks\n\n🙌 At Home: Shadow Puppet show with flashlights!\n💜 Mom: 5 mins journaling – what's going well?
+LOCATION:Kenilworth Park\, Asheville\, NC 28803
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260717T200000
+DTEND;TZID=America/New_York:20260717T230000
+SUMMARY:🎬 [FREE] APR Movies in the Park + Downtown After 5 + Skyland VBS Starts!
+DESCRIPTION:🎬 APR Movies in the Park: Pack Square Park · Starts at dusk · FREE! · Bring blankets\, snacks\, bug spray\n\n🎸 Downtown After 5 Concert: Pack Square Park\, 5–9pm\, FREE entry · Live music + food vendors!\n\n⛪ Skyland UMC VBS begins today: July 17–21 · skylandumc.com\n\n🎭 At Home earlier: Paper Plate Masks\n💜 Mom: Extra-long shower + favorite playlist
+LOCATION:Pack Square Park\, Asheville\, NC 28801
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:COMMUNITY FREE
+COLOR:CYAN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260718T090000
+DTEND;TZID=America/New_York:20260718T130000
+SUMMARY:🌊 [TIER 4] Shope Creek Trail – Wading + APR Block Party!
+DESCRIPTION:Easy flat trail to Shope Creek – gentle wading spots perfect for toddlers!\n\n📍 East Asheville\, off Swannanoa River Rd area\n💰 FREE\n🔗 romanticasheville.com/shope-creek\n\n👟 Bring: Water shoes\, snacks\, towels\n\n🎉 APR Community Block Party also today!\n\n🎨 At Home: Sticky Wall Art (contact paper + foam shapes)
+LOCATION:Shope Creek Trail\, East Asheville\, NC
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260719T090000
+DTEND;TZID=America/New_York:20260719T120000
+SUMMARY:🌺 [TIER 4] Azalea Park & Swannanoa River
+DESCRIPTION:Beautiful river-access park in East Asheville with picnic tables\, river access\, and a playground.\n\n📍 Azalea Park\, East Asheville (off Azalea Rd)\n💰 FREE\n🔗 ashevillenc.gov/parks\n\n🎨 At Home: Sticky Wall Art\n💜 Mom: 5 mins sun on your face outside
+LOCATION:Azalea Park\, East Asheville\, NC 28803
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260720T100000
+DTEND;TZID=America/New_York:20260720T120000
+SUMMARY:🎪 [APR FREE] ⭐ Tiny Tykes Play Date – Southside Center
+DESCRIPTION:APR Tiny Tykes Play Date – indoor gym play at Southside Community Center!\n\n💡 WHAT IS TINY TYKES? APR sets up a full indoor gym with mats\, soft balls\, tunnels\, and balance beams. It is 100% FREE structured play for toddlers ages 0–5. The gym is organized and supervised by APR staff.\n\n⚠️ HOW TO REGISTER: Go to AVLREC.com and search "Tiny Tykes." Registration opens 30 DAYS before the event date. It fills up fast! If you miss online registration\, call 828-259-5800 to ask about waitlist or walk-ins.\n\n📍 Southside Community Center\, 285 Livingston St\, Asheville\n💰 FREE\n☎️ 828-259-5800\n🔗 avlrec.com\n\n🍞 At Home: Playdough Bakery\n💜 Mom: Relax your jaw and drop your shoulders
+LOCATION:Dr. Wesley Grant Sr. Southside Community Center\, 285 Livingston St\, Asheville\, NC 28801
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260721T100000
+DTEND;TZID=America/New_York:20260721T120000
+SUMMARY:🎡 [FREE] ⭐ Murphy-Oakley Park – Asheville's Inclusive Playground!
+DESCRIPTION:Asheville's FIRST all-abilities\, inclusive playground! A must-visit.\n\n💡 WHAT MAKES IT SPECIAL: Fully fenced · Rubberized non-slip surface · Slides\, climbing structures\, spinning toys · Musical instruments to play · Cognitive play areas · SERENITY SPOT for caregivers who need a breather!\n\n📍 715 Fairview Rd\, Asheville\, NC 28803\n💰 FREE\n🔗 ashevillenc.gov\n\n⚠️ Limited shade – plan for morning visit and bring sunscreen + hats!\n\n🖌️ At Home: Sponge Painting\n💜 Mom: Light a candle this evening
+LOCATION:Murphy-Oakley Park\, 715 Fairview Rd\, Asheville\, NC 28803
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260722T100000
+DTEND;TZID=America/New_York:20260722T120000
+SUMMARY:🌟 [TIER 2 PAID] We Rock the Spectrum – Sensory Safe Kids' Gym
+DESCRIPTION:A sensory-safe indoor gym designed for ALL kids\, especially those with sensory needs.\n\n💡 WHAT'S INSIDE: Zip lines\, therapy swings\, crash pads\, indoor play structures\, and calm sensory areas. Unlike typical gyms\, this space is designed to be calming and inclusive.\n\n📍 630 Hendersonville Rd\, Asheville\, NC 28803\n💰 Paid – check werockthespectrumasheville.com for open play pricing\n🔗 werockthespectrumasheville.com\n\n🍝 At Home: Pasta Sorting by color and shape\n💜 Mom: 5 mins with eyes closed\, no phone
+LOCATION:630 Hendersonville Rd\, Asheville\, NC 28803
+URL:https://werockthespectrumasheville.com
+CATEGORIES:PAID VENUE
+COLOR:ORANGE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260723T100000
+DTEND;TZID=America/New_York:20260723T120000
+SUMMARY:🏙️ [APR FREE] APR Toddler Takeover (Rotation)
+DESCRIPTION:APR Toddler Takeover – organized play stations at a rotating city park\, designed for ages 2–5.\n\n⚠️ CHECK LOCATION at AVLREC.com or call 828-259-5800\n💰 FREE\n\n🎳 At Home: Tube Marble Run with toilet paper rolls\n💜 Mom: Facial massage with a spoon (seriously works!)
+LOCATION:Check AVLREC.com for park rotation\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260724T100000
+DTEND;TZID=America/New_York:20260724T130000
+SUMMARY:🏊 [POOL $3] Southside Community Center Pool + WNC Moth Night!
+DESCRIPTION:The ONLY City of Asheville public pool open this summer (post-Helene).\n\n📍 285 Livingston St\, Asheville\, NC 28801\n💰 $3/person/day\n⏰ Mon–Fri 10am–7pm\, Sat 11am–7pm\, Sun 12pm–7pm\n🔗 ashevillecitypools.com\n☎️ 828-348-4770\n\n🛟 Toddler play zone + lounge deck + changing rooms\n\n🦋 TONIGHT: WNC Nature Center Moth Night! 8:30pm at 75 Gashes Creek Rd\n   Learn about moth ecology + interactive activities · wildwnc.org\n\n🟤 At Home: Oobleck Sensory Bin (cornstarch + water)\n💜 Mom: Listen to a podcast on the drive home
+LOCATION:Dr. Wesley Grant Sr. Southside Community Center\, 285 Livingston St\, Asheville\, NC 28801
+URL:https://ashevillecitypools.com
+CATEGORIES:COMMUNITY POOL
+COLOR:CYAN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260725T090000
+DTEND;TZID=America/New_York:20260725T170000
+SUMMARY:🚂 [TIER 4 SPECIAL] Day Out with Thomas – Whittier NC!
+DESCRIPTION:THE toddler bucket-list event! Ride a real train with Thomas the Tank Engine!\n\n📍 Great Smoky Mountains Railroad · 226 Everett St\, Bryson City (board in Whittier area)\n🚗 ~1 hour drive from Asheville\n💰 Tickets required – book in advance at gsmr.com\n🔗 gsmr.com\n\n🎉 This is a SPECIAL DAY – pack a good lunch\, wear comfy clothes\, bring the camera!
+LOCATION:Great Smoky Mountains Railroad\, 226 Everett St\, Bryson City\, NC 28713
+URL:https://www.gsmr.com
+CATEGORIES:DAY TRIP SPECIAL
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260726T090000
+DTEND;TZID=America/New_York:20260726T130000
+SUMMARY:🏞️ [TIER 4] Warren Wilson College River Trails
+DESCRIPTION:Beautiful\, peaceful river access trails along the Swannanoa River at Warren Wilson College.\n\n📍 701 Warren Wilson Rd\, Swannanoa\, NC 28778\n💰 FREE · Public trail access\n🌿 Flat walking paths – stroller-friendly sections · Serene natural setting\n\n🎨 Pack a simple nature activity: collect rocks\, look for animal tracks!
+LOCATION:Warren Wilson College\, 701 Warren Wilson Rd\, Swannanoa\, NC 28778
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260727T100000
+DTEND;TZID=America/New_York:20260727T120000
+SUMMARY:🎡 [APR FREE] Park Hop Adventures + Jake Rusher Park Backup
+DESCRIPTION:APR Park Hop Adventures – mobile toddler play\, rotating city parks.\n\n⚠️ Check AVLREC.com or call 828-259-5800 for today's park location\n💰 FREE · Ages 2–5\n🔗 avlrec.com\n\n🌳 Backup option if APR is elsewhere: Jake Rusher Park (fully fenced playground)
+LOCATION:Check AVLREC.com for today's park\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260728T100000
+DTEND;TZID=America/New_York:20260728T120000
+SUMMARY:✂️ [APR FREE] Crafty Kids Session
+DESCRIPTION:APR Crafty Kids – guided toddler art and craft sessions.\n\n⚠️ Check AVLREC.com for center location\n🔗 avlrec.com\n💰 FREE\n☎️ 828-259-5800\n\nRegister 30 days before the event date!
+LOCATION:Check AVLREC.com for center\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260729T100000
+DTEND;TZID=America/New_York:20260729T120000
+SUMMARY:🏋️ [TIER 2 PAID] The Little Gym – South Asheville (Open Gym)
+DESCRIPTION:The Little Gym offers structured children's gym classes AND "Open Gym" for non-members.\n\n💡 Call ahead to confirm Open Gym hours – they vary!\n\n📍 3344 Hendersonville Rd\, Asheville\, NC 28803\n💰 Open Gym fee – call for pricing\n🔗 thelittlegym.com/south-asheville\n\nAges 0–6 · Also check for "Funny Fridays" specials!
+LOCATION:3344 Hendersonville Rd\, Asheville\, NC 28803
+URL:https://thelittlegym.com
+CATEGORIES:PAID VENUE
+COLOR:ORANGE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260730T100000
+DTEND;TZID=America/New_York:20260730T120000
+SUMMARY:🫧 [APR FREE] APR Foam Frenzy in the Park + Mountain Dance & Folk Festival Begins!
+DESCRIPTION:FOAM FRENZY: Industrial foam machines fill the park! Wear swimsuits!\n\n⚠️ Check AVLREC.com for park location · FREE · All ages\n\n🎶 Mountain Dance & Folk Festival begins tonight! July 30–Aug 1\n   Downtown Asheville · Free/low cost · Celebrating Appalachian music & dance!
+LOCATION:Check AVLREC.com for Foam Frenzy park\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260731T190000
+DTEND;TZID=America/New_York:20260731T210000
+SUMMARY:💧 [FREE] Splasheville + Asheville Drum Circle – End of July!
+DESCRIPTION:End of July celebration!\n\n💧 Splasheville Splash Pad: Pack Square Park · 9am–8:30pm · FREE\n\n🥁 Asheville Drum Circle: Pritchard Park · Every Friday at dusk · FREE! Bring a blanket · Kids love dancing here!\n\nDouble the fun tonight!
+LOCATION:Pritchard Park\, Asheville\, NC 28801
+URL:https://www.ashevilledrumcircle.com
+CATEGORIES:COMMUNITY FREE
+COLOR:CYAN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260801T090000
+DTEND;TZID=America/New_York:20260801T130000
+SUMMARY:🏞️ [TIER 4] Hominy Creek River Park + Mountain Dance Festival Finale
+DESCRIPTION:River access park with easy trail\, picnic area\, and wading spots for toddlers.\n\n📍 Off Sandhill Rd\, Asheville\, NC 28806\n💰 FREE\n🔗 ashevillenc.gov/parks\n\n🎶 Mountain Dance & Folk Festival FINALE today! Downtown AVL · FREE entry · 2pm onwards
+LOCATION:Hominy Creek River Park\, Asheville\, NC 28806
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260802T100000
+DTEND;TZID=America/New_York:20260802T160000
+SUMMARY:🌊 [TIER 4 BIG DAY] Lake Lure Beach Day + APR First Saturday Playdate!
+DESCRIPTION:Lake Lure Beach – iconic mountain lake with sandy beach\, swimming\, and boat rentals!\n\n📍 Lake Lure\, NC 28746 (~45 min from Asheville)\n💰 Beach admission required\n🔗 lakelure.com\n\n🏖️ Bring: Sunscreen\, water shoes\, towels\, packed lunch + snacks\, life vests for littles\n\n📅 ALSO: APR First Saturday Playdate today! Check AVLREC.com if you prefer a stay-close option.
+LOCATION:Lake Lure\, NC 28746
+URL:https://www.lakelure.com
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260803T100000
+DTEND;TZID=America/New_York:20260803T120000
+SUMMARY:🎪 [APR FREE] ⭐ Tiny Tykes Play Date – Stephens-Lee or Southside
+DESCRIPTION:APR Tiny Tykes Play Date!\n\n💡 WHAT IS TINY TYKES? APR staff set up a full indoor gym: mats\, soft balls\, tunnels\, balance beams\, hula hoops. Supervised free play. Perfect for ages 0–5. Indoors = stays cool on hot days!\n\n⚠️ HOW TO GET IN: Register at AVLREC.com – opens 30 DAYS before. Fills up FAST. Call 828-259-5800 if you miss the window.\n\n📍 Stephens-Lee Community Center or Southside Center (check AVLREC.com)\n💰 FREE\n🔗 avlrec.com\n☎️ 828-259-5800
+LOCATION:Check AVLREC.com – Stephens-Lee or Southside Community Center\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260804T100000
+DTEND;TZID=America/New_York:20260804T120000
+SUMMARY:🎡 [FREE] ⭐ Murphy-Oakley Park – All-Abilities Inclusive Playground
+DESCRIPTION:Return visit to Asheville's best inclusive playground!\n\n💡 WHY IT'S SPECIAL: Asheville's FIRST all-abilities playground. Fully fenced with rubberized surface so falls don't hurt. Musical instrument play area. Cognitive play zones. Spinning + climbing. SERENITY CORNER for tired caregivers.\n\n📍 715 Fairview Rd\, Asheville\, NC 28803\n💰 FREE\n⚠️ Go in the morning – limited shade!\n🔗 ashevillenc.gov
+LOCATION:Murphy-Oakley Park\, 715 Fairview Rd\, Asheville\, NC 28803
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260805T100000
+DTEND;TZID=America/New_York:20260805T120000
+SUMMARY:🦘 [TIER 2 PAID] Sky Zone Trampoline Park – Little Jumpers
+DESCRIPTION:Sky Zone's "Little Jumpers" morning hours – designed for toddlers and young kids!\n\n📍 1836 Hendersonville Rd\, Asheville\, NC 28803\n💰 Paid – check skyzone.com/asheville for Little Jumpers pricing\n🔗 skyzone.com/asheville\n\n⏰ Little Jumpers = AM hours only. Call ahead to confirm times!\nSimilar to Launch Trampoline – toddler-dedicated zone.
+LOCATION:1836 Hendersonville Rd\, Asheville\, NC 28803
+URL:https://www.skyzone.com/asheville
+CATEGORIES:PAID VENUE
+COLOR:ORANGE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260806T100000
+DTEND;TZID=America/New_York:20260806T120000
+SUMMARY:🌿 [FREE] Kenilworth Park Playground
+DESCRIPTION:Quiet neighborhood playground with open field and shaded seating.\n\n📍 Kenilworth neighborhood\, Asheville\, NC\n💰 FREE\n🔗 ashevillenc.gov/parks\n\nBring a picnic! Great on a weekday morning when it's quiet.
+LOCATION:Kenilworth Park\, Asheville\, NC 28803
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260807T100000
+DTEND;TZID=America/New_York:20260807T120000
+SUMMARY:🏊 [APR FREE] APR Tiny Tykes Triathlon + Drum Circle!
+DESCRIPTION:APR Tiny Tykes Triathlon – a fun mini triathlon event for toddlers: running\, "biking" (balance bikes)\, and splash play!\n\n📍 Pack Square Park\, Asheville\n💰 FREE · Ages 2–5\n🔗 avlrec.com\n\n🥁 TONIGHT: Asheville Drum Circle at Pritchard Park at dusk!
+LOCATION:Pack Square Park\, Asheville\, NC 28801
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260808T100000
+DTEND;TZID=America/New_York:20260808T160000
+SUMMARY:🐝 [COMMUNITY DAY TRIP] Black Mountain Sourwood Festival + APR Back to School Bash!
+DESCRIPTION:Black Mountain Sourwood Festival – honey tasting\, crafts\, family activities in charming downtown Black Mountain!\n\n📍 Downtown Black Mountain\, NC 28711 (~20 min from Asheville)\n💰 Free entry\n🔗 blackmountainnc.org\n\n🎒 APR Back to School Bash also today at a community center – check AVLREC.com
+LOCATION:Downtown Black Mountain\, NC 28711
+URL:https://blackmountainnc.org
+CATEGORIES:COMMUNITY EVENT
+COLOR:CYAN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260809T090000
+DTEND;TZID=America/New_York:20260809T140000
+SUMMARY:🌊 [TIER 4] Graveyard Fields Lower Falls – Blue Ridge Pkwy
+DESCRIPTION:One of the most spectacular easy hikes in WNC!\n\n📍 Blue Ridge Parkway milepost 418.8\n💰 FREE (Blue Ridge Pkwy is free)\n🔗 fs.usda.gov (search Graveyard Fields)\n\n⚠️ TRAIL NOTES: 1.5mi round trip. Trail is NOT stroller-friendly – use a toddler carrier backpack. Swimming/wading in the pool below the falls. Water shoes essential!\n\n⚠️ POOL NOTE: Hominy Valley County Pool closes TODAY (Aug 9)!
+LOCATION:Blue Ridge Parkway Milepost 418.8\, Brevard\, NC 28712
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260810T100000
+DTEND;TZID=America/New_York:20260810T120000
+SUMMARY:🎡 [APR FREE] Park Hop Adventures
+DESCRIPTION:APR mobile toddler play at rotating city parks.\n\n⚠️ Check AVLREC.com or call 828-259-5800 for today's park · FREE · Ages 2–5
+LOCATION:Check AVLREC.com for today's park\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260811T100000
+DTEND;TZID=America/New_York:20260811T120000
+SUMMARY:💦 [APR FREE] APR Toddler Takeover
+DESCRIPTION:APR Toddler Takeover – organized play stations at city parks for ages 2–5.\n\nCheck AVLREC.com for park location · FREE\n☎️ 828-259-5800
+LOCATION:Check AVLREC.com for park rotation\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260812T100000
+DTEND;TZID=America/New_York:20260812T130000
+SUMMARY:🏠 [TIER 2 PAID] Mountain Play Lodge – 2nd Visit! (August)
+DESCRIPTION:Second visit to Mountain Play Lodge – by now your toddler knows the layout and will run straight to their favorite slides!\n\n📍 3389 Hendersonville Rd\, Arden\, NC 28704\n💰 Paid\n🔗 mountainplaylodge.com\n\nIndoor soft play\, themed playhouses\, massive slides\, mini-town · Ages 0–7
+LOCATION:3389 Hendersonville Rd\, Arden\, NC 28704
+URL:https://mountainplaylodge.com
+CATEGORIES:PAID VENUE
+COLOR:ORANGE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260813T100000
+DTEND;TZID=America/New_York:20260813T120000
+SUMMARY:🌿 [FREE] Lake Julian Park – Picnic + Fishing Pier
+DESCRIPTION:Beautiful county park – note that swimming is NOT allowed in the lake\, but the grounds are gorgeous!\n\n📍 4 Julian Lane\, Arden\, NC 28704\n💰 FREE (parking fee may apply)\n🔗 buncombecounty.org/parks\n\nOpen fields\, fishing pier\, picnic pavilion\, paddle boat rentals · Kids love watching the ducks!
+LOCATION:Lake Julian Park\, 4 Julian Lane\, Arden\, NC 28704
+URL:https://www.buncombecounty.org/parks
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260814T173000
+DTEND;TZID=America/New_York:20260814T200000
+SUMMARY:🐻 [TICKETED EVENT] WNC Nature Center – Brews & Bears + APR Movies in the Park + Downtown After 5!
+DESCRIPTION:THREE amazing things tonight!\n\n🐻 WNC NATURE CENTER BREWS & BEARS:\n   75 Gashes Creek Rd · 5:30–8pm\n   After-hours wildlife access · Live music · Food trucks\n   Bear popsicle enrichment! · Tickets at wildwnc.org\n   ALL AGES WELCOME\n\n🎬 APR MOVIES IN THE PARK: Pack Square Park · After dusk · FREE · Bring blankets!\n\n🎸 DOWNTOWN AFTER 5: Pack Square Park · 5–9pm · FREE entry · Live music + food vendors · Last one until fall!
+LOCATION:WNC Nature Center\, 75 Gashes Creek Rd\, Asheville\, NC 28805
+URL:https://wildwnc.org
+CATEGORIES:COMMUNITY EVENT
+COLOR:CYAN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260815T100000
+DTEND;TZID=America/New_York:20260815T150000
+SUMMARY:🦬 [TIER 4 UNIQUE] Dr. King's Farm / Bison Tour
+DESCRIPTION:A truly unique WNC experience – see American bison up close!\n\n⚠️ CALL AHEAD to confirm tour times and availability\n🔗 drkingsfarm.com\n\n📍 Check website for address and directions\n💰 Tour fee – check website\n\n🎉 Kids are absolutely amazed by the bison! A memory-maker.
+LOCATION:Dr. King's Farm\, WNC Area
+URL:https://www.drkingsfarm.com
+CATEGORIES:DAY TRIP SPECIAL
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260816T090000
+DTEND;TZID=America/New_York:20260816T150000
+SUMMARY:🌊 [TIER 4] Looking Glass Falls + Sliding Rock – Pisgah National Forest
+DESCRIPTION:Classic WNC waterfalls and a natural waterslide!\n\n📍 Pisgah National Forest\, near Brevard NC (~40 min from Asheville)\n💰 Sliding Rock: $5/car · Looking Glass Falls: FREE (roadside)\n🔗 fs.usda.gov (search Sliding Rock & Looking Glass Falls)\n\n⏰ Sliding Rock has LIFEGUARDS on duty in summer · Water shoes essential for Sliding Rock!\n🌊 Looking Glass Falls: park roadside\, easy access waterfall viewing\n\n⚠️ Sliding Rock: toddlers need to be carried on the rock – it's a natural slide. Adults should go first!
+LOCATION:Sliding Rock\, Pisgah National Forest\, Brevard\, NC 28712
+CATEGORIES:DAY TRIP NATURE
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260817T100000
+DTEND;TZID=America/New_York:20260817T120000
+SUMMARY:🎨 [APR FREE] ⭐ MAGNIFICENT MESSES! Sensory Art – WEAR OLD CLOTHES!
+DESCRIPTION:THE most popular APR summer event! Messy sensory art for kids.\n\n💡 WHAT HAPPENS: Mud\, finger paint\, bubbles\, slime\, shaving cream art – all outdoors. Cleanup is done ON-SITE (they hose everyone down). This is a FAMILY memory.\n\n⚠️ WEAR OLD CLOTHES + SWIMSUITS. Bring a change of clothes for after!\n⚠️ REGISTER IMMEDIATELY when the 30-day window opens at AVLREC.com – this sells out!\n\n📍 Check AVLREC.com for location\n💰 FREE\n☎️ 828-259-5800\n🔗 avlrec.com
+LOCATION:Check AVLREC.com for Magnificent Messes location\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260818T100000
+DTEND;TZID=America/New_York:20260818T120000
+SUMMARY:🎠 [FREE] Tempie Avery Montford Center Playground
+DESCRIPTION:Shaded playground with community garden at Montford Community Center.\n\n📍 34 Pearson Dr\, Asheville\, NC 28801\n💰 FREE\n\nA great spot on a hot August day – good shade coverage!
+LOCATION:Tempie Avery Montford Community Center\, 34 Pearson Dr\, Asheville\, NC 28801
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260819T100000
+DTEND;TZID=America/New_York:20260819T140000
+SUMMARY:🧪 [TIER 2 PAID] Hands On! Children's Museum – Hendersonville (2nd Visit)
+DESCRIPTION:Second trip to the children's museum – they remember the fun activities and are ready to go deeper!\n\n📍 318 N Main St\, Hendersonville\, NC 28792\n💰 Paid admission\n🔗 handsonwnc.org\n\n~30 minute drive · Ages 0–10 · LEGO ramp\, water table\, grocery store roleplay\, STEM labs
+LOCATION:318 N Main St\, Hendersonville\, NC 28792
+URL:https://handsonwnc.org
+CATEGORIES:PAID VENUE
+COLOR:ORANGE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260820T100000
+DTEND;TZID=America/New_York:20260820T120000
+SUMMARY:✂️ [APR FREE] APR Crafty Kids
+DESCRIPTION:APR Crafty Kids guided toddler art session.\n\nCheck AVLREC.com for location · Register 30 days before · FREE\n☎️ 828-259-5800
+LOCATION:Check AVLREC.com for center\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260821T190000
+DTEND;TZID=America/New_York:20260821T210000
+SUMMARY:🥁 [FREE] Asheville Drum Circle – Last Big Summer Drum Circle! + Downtown After 5!
+DESCRIPTION:The last big Friday Drum Circle of summer!\n\n🥁 Drum Circle: Pritchard Park · Every Friday at dusk · FREE · Bring blankets\n🎸 Downtown After 5: Pack Square Park · 5–9pm · FREE · Last concert of summer!\n\nOne of the best nights of summer – take the whole crew!
+LOCATION:Pritchard Park\, Asheville\, NC 28801
+URL:https://www.ashevilledrumcircle.com
+CATEGORIES:COMMUNITY FREE
+COLOR:CYAN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260822T090000
+DTEND;TZID=America/New_York:20260822T150000
+SUMMARY:🕌 [TIER 4] Linville Caverns – Underground Cave Tour!
+DESCRIPTION:A unique adventure into underground caves – always 52°F inside!\n\n📍 US-221\, Marion\, NC 28752 (~1 hour from Asheville)\n💰 Admission required · Buy tickets at linvillecaverns.com\n🔗 linvillecaverns.com\n\n⚠️ BRING LAYERS – it's cold inside year-round!\n🧒 Age note: Kids 4+ tend to be most engaged by the cave formations. Younger toddlers may be nervous of the dark – bring a small flashlight!\n\nGuided tours depart regularly throughout the day.
+LOCATION:Linville Caverns\, US Hwy 221\, Marion\, NC 28752
+URL:https://linvillecaverns.com
+CATEGORIES:DAY TRIP SPECIAL
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260823T090000
+DTEND;TZID=America/New_York:20260823T140000
+SUMMARY:🍏 [TIER 4 SEASONAL] Jeter Mountain Farm – Apple Picking Begins!
+DESCRIPTION:Late August marks the start of apple picking season in Henderson County!\n\n📍 Hendersonville\, NC area (~45 min from Asheville)\n💰 Paid – u-pick prices per pound\n🔗 jeterfarm.com\n\n⚠️ CHECK WEBSITE for seasonal opening – availability depends on harvest. Best to call ahead!\n\n🍎 Bring bags\, wear closed-toe shoes\, pack snacks and water\n💡 Kids LOVE pulling apples off the trees – pure magic!
+LOCATION:Jeter Mountain Farm\, Hendersonville area\, NC
+URL:https://jeterfarm.com
+CATEGORIES:DAY TRIP SEASONAL
+COLOR:PURPLE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260824T100000
+DTEND;TZID=America/New_York:20260824T120000
+SUMMARY:🎡 [FREE] ⭐ Murphy-Oakley Park – 3rd Visit!
+DESCRIPTION:Murphy-Oakley Park – Asheville's all-abilities inclusive playground. 3rd visit = they're pros!\n\n📍 715 Fairview Rd\, Asheville\, NC 28803\n💰 FREE\n\n💡 By now your toddler knows exactly what they love here. Let them lead!\n⚠️ Morning visit recommended – limited shade.
+LOCATION:Murphy-Oakley Park\, 715 Fairview Rd\, Asheville\, NC 28803
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260825T100000
+DTEND;TZID=America/New_York:20260825T120000
+SUMMARY:📚 [APR FREE] Fall Play & Learn Registration + Open Play
+DESCRIPTION:APR Fall session preview and open registration begins!\n\nCheck AVLREC.com for fall programming details · 828-259-5800\nStart planning your fall activities now!\n\nAlso: Open play available – great low-key morning activity.
+LOCATION:Check AVLREC.com for location\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260826T100000
+DTEND;TZID=America/New_York:20260826T130000
+SUMMARY:🌋 [TIER 2 PAID] Asheville Museum of Science (AMOS) – STEM Day!
+DESCRIPTION:Hands-on STEAM learning for all ages!\n\n📍 43 Patton Ave\, Downtown Asheville\, NC 28801\n💰 Paid admission – check ashevillemuseumofscience.org for pricing\n🔗 ashevillemuseumofscience.org\n\n🔬 Minerals\, fossils\, geology exhibits · Small museum = perfect for toddler attention spans (1–2 hours max) · Interactive displays they can touch!
+LOCATION:43 Patton Ave\, Asheville\, NC 28801
+URL:https://www.ashevillemuseumofscience.org
+CATEGORIES:PAID VENUE
+COLOR:ORANGE
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260827T100000
+DTEND;TZID=America/New_York:20260827T120000
+SUMMARY:🎪 [APR FREE] ⭐ Tiny Tykes Play Date – End of Summer Celebration!
+DESCRIPTION:One of the last Tiny Tykes sessions of summer!\n\n💡 WHAT IS TINY TYKES? Indoor gym play set up by APR staff: mats\, soft balls\, tunnels\, balance beams. FREE structured play for ages 0–5. Indoor = cool on hot August days!\n\n⚠️ REGISTER at AVLREC.com – opens 30 days before. Call 828-259-5800 if you have questions.\n\n📍 Stephens-Lee or Southside Center – check AVLREC.com\n💰 FREE
+LOCATION:Check AVLREC.com for center\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260828T190000
+DTEND;TZID=America/New_York:20260828T210000
+SUMMARY:💧 [FREE] Splasheville – Summer's Last Splash! + Drum Circle
+DESCRIPTION:Final summer Splasheville outing – soak it in!\n\n💧 Splasheville: Pack Square Park · 9am–8:30pm · FREE\n🥁 Drum Circle: Pritchard Park at dusk · FREE\n\nEnd the summer the right way – all together\, wet\, and happy! 🌟
+LOCATION:Pack Square Park\, Asheville\, NC 28801
+URL:https://www.ashevillenc.gov/parks
+CATEGORIES:COMMUNITY FREE
+COLOR:CYAN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260829T110000
+DTEND;TZID=America/New_York:20260829T150000
+SUMMARY:🎉 SUMMER WRAP PARTY – YOU DID IT MAMA! 🌟
+DESCRIPTION:Summer is a wrap! Celebrate with your littles.\n\nIce cream\, backyard play\, favorite movies\, and a big hug for making it through an incredible summer.\n\nYOU SHOWED UP EVERY SINGLE DAY. 🥹💜\n\nStart thinking about fall APR programs at AVLREC.com!
+LOCATION:Home 💜
+CATEGORIES:FAMILY
+COLOR:YELLOW
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260830T100000
+DTEND;TZID=America/New_York:20260830T120000
+SUMMARY:🎨 [APR FREE] ⭐ Magnificent Messes #2 – FINAL of Summer!
+DESCRIPTION:Second and FINAL Magnificent Messes of summer!\n\n🎨 Mud\, paint\, bubbles\, slime · Wear swimsuits + old clothes · Cleanup on-site (they hose you down!)\n\n⚠️ Register at AVLREC.com – opens 30 days before · FREE · Ages 0–6
+LOCATION:Check AVLREC.com for location\, Asheville\, NC
+URL:https://www.avlrec.com
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20260831T090000
+DTEND;TZID=America/New_York:20260831T120000
+SUMMARY:🌸 [FREE] NC Arboretum – Playing Woods – Perfect Final Morning
+DESCRIPTION:The perfect end to a perfect summer.\n\n📍 100 Frederick Law Olmsted Way\, Asheville\, NC 28806\n💰 FREE for children! ($12 parking fee for adults)\n🔗 ncarboretum.org\n\n🌿 "Playing Woods" nature discovery area – logs to climb\, rocks to investigate\, trees to touch\n🏃 Accessible paved paths · ecoEXPLORE nature passport program for kids\n\nLast day of August – breathe it in. 🍂
+LOCATION:NC Arboretum\, 100 Frederick Law Olmsted Way\, Asheville\, NC 28806
+URL:https://www.ncarboretum.org
+CATEGORIES:APR FREE
+COLOR:GREEN
+END:VEVENT
+
+END:VCALENDAR

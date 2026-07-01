@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>☀️ Asheville Family Guide — Summer 2026</title>
+<meta name="description" content="Complete summer 2026 family activity guide for Asheville, NC — printable calendars, Google Calendar import, and a full activities directory with links.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Nunito',sans-serif; background:#FFFDF7; color:#1A1A2E; min-height:100vh; }
+
+  .hero {
+    background: linear-gradient(135deg, #FF8A65 0%, #FFD54F 35%, #81C784 65%, #4FC3F7 100%);
+    padding: 60px 24px 48px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.08'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-content { position: relative; }
+  .hero h1 { font-family:'Fredoka One',cursive; font-size:clamp(2.2em,6vw,4em); color:white; text-shadow:3px 3px 0 rgba(0,0,0,0.15); }
+  .hero p { font-size:clamp(1em,2.5vw,1.25em); color:rgba(255,255,255,0.96); font-weight:700; margin-top:10px; }
+  .hero-emoji { font-size:clamp(1.8em,5vw,2.8em); margin-top:14px; display:block; }
+
+  .section-label {
+    text-align:center;
+    font-family:'Fredoka One',cursive;
+    font-size:1.1em;
+    color:#888;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    padding:32px 24px 8px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 16px 24px 48px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px 24px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.09);
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-top: 5px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 10px 36px rgba(0,0,0,0.14); }
+  .card-icon { font-size: 2.8em; }
+  .card-label {
+    font-size: 0.7em;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    width: fit-content;
+  }
+  .card h2 { font-family:'Fredoka One',cursive; font-size:1.4em; line-height:1.2; }
+  .card p { font-size:0.88em; color:#555; line-height:1.6; flex:1; }
+  .card-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82em;
+    font-weight: 800;
+    padding: 8px 18px;
+    border-radius: 10px;
+    color: white;
+    margin-top: 4px;
+    width: fit-content;
+  }
+
+  /* Card color variants */
+  .card-jul { border-color: #FF8A65; }
+  .card-jul .card-label { background:#FBE9E7; color:#BF360C; }
+  .card-jul .card-cta { background:#FF8A65; }
+
+  .card-aug { border-color: #81C784; }
+  .card-aug .card-label { background:#E8F5E9; color:#1B5E20; }
+  .card-aug .card-cta { background:#66BB6A; }
+
+  .card-cal { border-color: #4FC3F7; }
+  .card-cal .card-label { background:#E3F2FD; color:#01579B; }
+  .card-cal .card-cta { background:#29B6F6; }
+
+  .card-guide { border-color: #CE93D8; }
+  .card-guide .card-label { background:#F3E5F5; color:#4A148C; }
+  .card-guide .card-cta { background:#AB47BC; }
+
+  /* Quick tips section */
+  .tips { background: #1A1A2E; color: white; padding: 40px 24px; }
+  .tips-inner { max-width:1080px; margin:0 auto; }
+  .tips h2 { font-family:'Fredoka One',cursive; font-size:2em; color:#FFD54F; margin-bottom:20px; text-align:center; }
+  .tips-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+  .tip-card {
+    background: rgba(255,255,255,0.07);
+    border-radius: 14px;
+    padding: 18px;
+    border-left: 4px solid;
+  }
+  .tip-card h3 { font-size:0.95em; font-weight:800; margin-bottom:6px; }
+  .tip-card p { font-size:0.82em; color:rgba(255,255,255,0.8); line-height:1.5; }
+  .tip-card a { color:#FFD54F; }
+
+  footer {
+    background: #111;
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.82em;
+  }
+  footer a { color: #FFD54F; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>☀️ Asheville Family Guide</h1>
+    <p>Summer 2026 · Toddler & Family Activities · Asheville, NC</p>
+    <span class="hero-emoji">🌻 🛝 🏊 🥁 🎪 🐻 🍎 🦋</span>
+  </div>
+</div>
+
+<div class="section-label">📂 Your Summer Toolkit</div>
+
+<div class="cards">
+
+  <a class="card card-jul" href="summer2026_july_calendar.html">
+    <div class="card-icon">📅</div>
+    <div class="card-label">🖨️ Printable Calendar</div>
+    <h2>July 2026 Visual Calendar</h2>
+    <p>One full page per month. Color-coded by tier with emojis for each day — designed so the littles can follow along! At-home activities and Mom Wellness moments included. Print in landscape mode.</p>
+    <div class="card-cta">Open July Calendar →</div>
+  </a>
+
+  <a class="card card-aug" href="summer2026_august_calendar.html">
+    <div class="card-icon">📅</div>
+    <div class="card-label">🖨️ Printable Calendar</div>
+    <h2>August 2026 Visual Calendar</h2>
+    <p>Full-page August calendar with every event, emoji, at-home activities, and Mom Wellness moments. VBS dates, community events, and special days all included. Print in landscape mode.</p>
+    <div class="card-cta">Open August Calendar →</div>
+  </a>
+
+  <a class="card card-cal" href="summer2026_asheville_family.ics" download>
+    <div class="card-icon">🗓️</div>
+    <div class="card-label">📲 Google Calendar Import</div>
+    <h2>Shared Calendar File (.ics)</h2>
+    <p>Download this file and import it into Google Calendar, Apple Calendar, or Outlook. Every event includes full descriptions, addresses, and website links. Share with your whole family group!</p>
+    <div class="card-cta">⬇️ Download .ics File</div>
+  </a>
+
+  <a class="card card-guide" href="summer2026_asheville_guide.html">
+    <div class="card-icon">📖</div>
+    <div class="card-label">🔗 Full Activities Guide</div>
+    <h2>Asheville Activities & Resource Guide</h2>
+    <p>The master document. All parks, paid venues, APR program details, pool schedules, VBS options, community events timeline, and every resource link you need for the whole summer.</p>
+    <div class="card-cta">Open Activities Guide →</div>
+  </a>
+
+</div>
+
+<div class="tips">
+  <div class="tips-inner">
+    <h2>⚡ Quick Reference Tips</h2>
+    <div class="tips-grid">
+      <div class="tip-card" style="border-color:#81C784;">
+        <h3>🎪 APR Registration</h3>
+        <p>All APR events register at <a href="https://www.avlrec.com" target="_blank">AVLREC.com</a>. Opens <strong>30 days before</strong> each event. Magnificent Messes sells out in HOURS — set a reminder!</p>
+      </div>
+      <div class="tip-card" style="border-color:#4FC3F7;">
+        <h3>🏊 Only City Pool Open 2026</h3>
+        <p>Southside Community Center Pool, 285 Livingston St · $3/person · May 23–Sep 7 · <a href="https://ashevillecitypools.com" target="_blank">ashevillecitypools.com</a> · ☎️ 828-348-4770</p>
+      </div>
+      <div class="tip-card" style="border-color:#FFD54F;">
+        <h3>✝️ VBS Still Coming!</h3>
+        <p>Trinity Baptist "Junkyard Redemption" Jul 12–17 · Skyland UMC Jul 17–21. Check <a href="https://tbcasheville.org" target="_blank">tbcasheville.org</a> and <a href="https://skylandumc.com" target="_blank">skylandumc.com</a>.</p>
+      </div>
+      <div class="tip-card" style="border-color:#F06292;">
+        <h3>🥁 Every Friday!</h3>
+        <p>Asheville Drum Circle at Pritchard Park every Friday at dusk — FREE, all summer. Kids love it. Bring a blanket and let them dance!</p>
+      </div>
+      <div class="tip-card" style="border-color:#CE93D8;">
+        <h3>🎡 Murphy-Oakley Park</h3>
+        <p>715 Fairview Rd · Asheville's FIRST all-abilities inclusive playground. Fully fenced, rubberized surface, serenity corner. Go in the morning — limited shade!</p>
+      </div>
+      <div class="tip-card" style="border-color:#FF8A65;">
+        <h3>📲 Add to Google Calendar</h3>
+        <p>Download the .ics file above → Google Calendar → Other Calendars (+) → Import → Upload file → Share with family!</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  ☀️ Asheville Family Guide · Summer 2026 ·
+  <a href="https://www.avlrec.com" target="_blank">AVLREC.com</a> ·
+  <a href="https://www.exploreasheville.com" target="_blank">ExploreAsheville.com</a> ·
+  <a href="https://www.macaronikid.com/asheville" target="_blank">MacaroniKid Asheville</a>
+</footer>
+
+</body>
+</html>

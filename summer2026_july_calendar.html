@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Summer Adventure — July 2026 🌻</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sky:    #4FC3F7;
+    --sun:    #FFD54F;
+    --grass:  #81C784;
+    --berry:  #F06292;
+    --plum:   #CE93D8;
+    --peach:  #FFAB91;
+    --mint:   #80CBC4;
+    --white:  #FFFDF7;
+    --ink:    #2D2D2D;
+    --muted:  #6B6B6B;
+    /* Tier colors */
+    --t1: #E8F5E9; /* Free/APR */
+    --t1b:#2E7D32;
+    --t2: #FFF3E0; /* Paid */
+    --t2b:#E65100;
+    --t3: #E3F2FD; /* Community */
+    --t3b:#1565C0;
+    --t4: #F3E5F5; /* Day-trip/Nature */
+    --t4b:#6A1B9A;
+    --home:#FFFDE7;
+    --home-b:#F57F17;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--white);
+    color: var(--ink);
+    padding: 20px;
+  }
+  @media print {
+    body { padding: 0; background: white; }
+    .no-print { display: none; }
+    .page { page-break-after: always; }
+  }
+  .page {
+    max-width: 1100px;
+    margin: 0 auto 40px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 40px rgba(0,0,0,0.10);
+  }
+  .page-header {
+    background: linear-gradient(135deg, #FF8A65 0%, #FFD54F 40%, #81C784 80%, #4FC3F7 100%);
+    padding: 28px 32px 20px;
+    text-align: center;
+    position: relative;
+  }
+  .page-header h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 3em;
+    color: white;
+    text-shadow: 3px 3px 0px rgba(0,0,0,0.15);
+    letter-spacing: 2px;
+  }
+  .page-header .subtitle {
+    font-size: 1.1em;
+    color: rgba(255,255,255,0.95);
+    font-weight: 700;
+    margin-top: 4px;
+  }
+  .decorative-row {
+    font-size: 2em;
+    margin-top: 8px;
+  }
+
+  /* Legend */
+  .legend {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 12px 24px;
+    background: #FAFAFA;
+    border-bottom: 2px solid #F0F0F0;
+    justify-content: center;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78em;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+  .legend-dot {
+    width: 12px; height: 12px;
+    border-radius: 50%;
+  }
+
+  /* Calendar grid */
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0;
+  }
+  .day-header {
+    background: #F5F5F5;
+    text-align: center;
+    padding: 8px 4px;
+    font-size: 0.72em;
+    font-weight: 900;
+    color: var(--muted);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #E0E0E0;
+    border-right: 1px solid #E0E0E0;
+  }
+  .day-cell {
+    min-height: 148px;
+    border-right: 1px solid #E8E8E8;
+    border-bottom: 1px solid #E8E8E8;
+    padding: 6px;
+    vertical-align: top;
+    position: relative;
+  }
+  .day-cell.empty { background: #FAFAFA; }
+  .day-cell.rest {
+    background: linear-gradient(135deg, #E8F5E9, #F1F8E9);
+  }
+  .day-num {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.3em;
+    color: var(--ink);
+    line-height: 1;
+  }
+  .day-emoji {
+    font-size: 1.6em;
+    margin: 2px 0;
+    display: block;
+  }
+  .day-main {
+    font-size: 0.72em;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 3px;
+    border-radius: 6px;
+    padding: 3px 5px;
+  }
+  .day-main a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dotted currentColor;
+  }
+  .day-main a:hover { text-decoration: underline; }
+  .day-sub {
+    font-size: 0.66em;
+    color: #555;
+    line-height: 1.3;
+    margin-bottom: 2px;
+  }
+  .day-home {
+    font-size: 0.65em;
+    background: var(--home);
+    color: var(--home-b);
+    border-radius: 5px;
+    padding: 2px 5px;
+    margin-top: 3px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .day-mom {
+    font-size: 0.60em;
+    color: #9C27B0;
+    font-style: italic;
+    margin-top: 2px;
+    line-height: 1.2;
+    font-weight: 600;
+  }
+  .tier-tag {
+    display: inline-block;
+    font-size: 0.58em;
+    font-weight: 900;
+    padding: 1px 5px;
+    border-radius: 10px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+  }
+  .t1  { background: var(--t1);  color: var(--t1b);  }
+  .t2  { background: var(--t2);  color: var(--t2b);  }
+  .t3  { background: var(--t3);  color: var(--t3b);  }
+  .t4  { background: var(--t4);  color: var(--t4b);  }
+  .rest-label {
+    font-family: 'Fredoka One', cursive;
+    font-size: 0.85em;
+    color: var(--grass);
+    text-align: center;
+    margin-top: 10px;
+  }
+  .footer {
+    background: linear-gradient(90deg, #FFD54F, #FF8A65);
+    padding: 12px 24px;
+    text-align: center;
+    font-size: 0.8em;
+    font-weight: 700;
+    color: white;
+  }
+  .vbs-banner {
+    background: linear-gradient(135deg, #7B1FA2, #C62828);
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 0.85em;
+    font-weight: 800;
+  }
+  .vbs-banner a { color: #FFD54F; }
+</style>
+</head>
+<body>
+<div class="no-print" style="text-align:center;padding:12px;background:#FFF3E0;border-radius:12px;margin-bottom:20px;font-family:'Nunito',sans-serif;font-weight:700;">
+  🖨️ To print: File → Print → Set to Landscape, "Fit to page." Each calendar is one page!
+</div>
+
+<!-- ============== JULY 2026 ============== -->
+<div class="page">
+  <div class="page-header">
+    <h1>☀️ July 2026 ☀️</h1>
+    <div class="subtitle">Our Summer Adventure Calendar — Asheville, NC</div>
+    <div class="decorative-row">🌻 🦋 🌈 🐸 🌊 🦁 🌺</div>
+  </div>
+
+  <!-- VBS notice for July -->
+  <div class="vbs-banner">
+    ✝️ VBS THIS MONTH! — Trinity Baptist "Junkyard Redemption" July 12–17 (PreK4+) ·
+    Skyland UMC VBS July 17–21 · <a href="https://tbcasheville.org" target="_blank">tbcasheville.org</a>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#81C784"></div> Tier 1 – Free/APR</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#FFB74D"></div> Tier 2 – Paid Venue</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#64B5F6"></div> Tier 3 – Community Event</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#BA68C8"></div> Tier 4 – Day Trip/Nature</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#FFF176"></div> At Home Activity</div>
+    <div class="legend-item">💜 Mom Wellness Moment</div>
+  </div>
+
+  <div class="cal-grid">
+    <!-- Day headers -->
+    <div class="day-header">Sun</div>
+    <div class="day-header">Mon</div>
+    <div class="day-header">Tue</div>
+    <div class="day-header">Wed</div>
+    <div class="day-header">Thu</div>
+    <div class="day-header">Fri</div>
+    <div class="day-header">Sat</div>
+
+    <!-- Week 0 padding: July 1 = Wednesday -->
+    <div class="day-cell empty"></div>
+    <div class="day-cell empty"></div>
+    <div class="day-cell empty"></div>
+
+    <!-- Jul 1 (Wed) - Tier 2 -->
+    <div class="day-cell">
+      <div class="day-num">1</div>
+      <span class="day-emoji">🏠</span>
+      <div class="tier-tag t2">Paid</div>
+      <div class="day-main t2"><a href="https://mountainplaylodge.com" target="_blank">🎪 Mountain Play Lodge</a></div>
+      <div class="day-sub">3389 Hendersonville Rd, Arden · Themed playhouses, massive slides, mini-town · Ages 0–7</div>
+      <div class="day-home">🧲 At Home: Tape Roadways</div>
+      <div class="day-mom">💜 Mom: Favorite song with eyes closed</div>
+    </div>
+
+    <!-- Jul 2 (Thu) - Tier 1 -->
+    <div class="day-cell">
+      <div class="day-num">2</div>
+      <span class="day-emoji">🌳</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🎡 APR Toddler Takeover</a></div>
+      <div class="day-sub">Check AVLREC.com for park rotation · Ages 2–5 · Organized play stations · Register at AVLREC.com</div>
+      <div class="day-home">🧪 At Home: Sink or Float</div>
+      <div class="day-mom">💜 Mom: 5 mins fresh air outside</div>
+    </div>
+
+    <!-- Jul 3 (Fri) - Tier 3 -->
+    <div class="day-cell">
+      <div class="day-num">3</div>
+      <span class="day-emoji">💦</span>
+      <div class="tier-tag t3">Free · Community</div>
+      <div class="day-main t3"><a href="https://www.ashevillenc.gov/parks" target="_blank">💧 Splasheville Splash Pad</a></div>
+      <div class="day-sub">Pack Square Park, Downtown AVL · Open 9am–8:30pm daily · No cost · Bring towels & snacks!</div>
+      <div class="day-home">🎨 At Home: Patriotic Fingerpainting</div>
+      <div class="day-mom">💜 Mom: Write down one gratitude</div>
+    </div>
+
+    <!-- Jul 4 (Sat) - Rest -->
+    <div class="day-cell rest">
+      <div class="day-num">4</div>
+      <span class="day-emoji">🎆</span>
+      <div class="rest-label">🇺🇸 Family Rest Day<br>+ 4th of July!</div>
+      <div class="day-sub" style="margin-top:6px;text-align:center;">Independence Day Block Party – Downtown AVL · Fireworks tonight! 🎇</div>
+    </div>
+
+    <!-- Week 2 -->
+    <!-- Jul 5 (Sun) - Tier 4 -->
+    <div class="day-cell">
+      <div class="day-num">5</div>
+      <span class="day-emoji">🏊</span>
+      <div class="tier-tag t4">Day Trip</div>
+      <div class="day-main t4"><a href="https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48165" target="_blank">🌲 Lake Powhatan Swimming Beach</a></div>
+      <div class="day-sub">Bent Creek Exp. Forest · Off NC-191 · Lifeguard on duty · Small fee · Sandy beach + shaded picnic area</div>
+      <div class="day-home">🎨 At Home: Shaving Cream Art</div>
+      <div class="day-mom">💜 Mom: Legs up the wall (5 mins)</div>
+    </div>
+
+    <!-- Jul 6 (Mon) - Tier 1 -->
+    <div class="day-cell">
+      <div class="day-num">6</div>
+      <span class="day-emoji">🛝</span>
+      <div class="tier-tag t1">Free</div>
+      <div class="day-main t1"><a href="https://www.ashevillenc.gov/parks" target="_blank">🌳 Jake Rusher Park</a></div>
+      <div class="day-sub">Fully fenced playground · Great for toddlers who run! · Bring snacks & bubbles</div>
+      <div class="day-home">🎨 At Home: Q-Tip Painting</div>
+      <div class="day-mom">💜 Mom: 5 deep breaths before leaving</div>
+    </div>
+
+    <!-- Jul 7 (Tue) - Tier 1 -->
+    <div class="day-cell">
+      <div class="day-num">7</div>
+      <span class="day-emoji">💦</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">💧 APR Summer Splash Water Day</a></div>
+      <div class="day-sub">Inflatable water slides + sprinklers · Rotates: Shiloh, Grant, or Malvern Hills Centers · Register AVLREC.com · Wear swimsuits!</div>
+      <div class="day-home">🔬 At Home: Magic Milk Experiment</div>
+      <div class="day-mom">💜 Mom: 5-min brain dump journal</div>
+    </div>
+
+    <!-- Jul 8 (Wed) - Tier 2 -->
+    <div class="day-cell">
+      <div class="day-num">8</div>
+      <span class="day-emoji">🔬</span>
+      <div class="tier-tag t2">Paid · Worth It!</div>
+      <div class="day-main t2"><a href="https://handsonwnc.org" target="_blank">🧪 Hands On! Children's Museum</a></div>
+      <div class="day-sub">318 N Main St, Hendersonville · LEGO ramp, grocery store roleplay, water table · ~30 min drive · Ages 0–10</div>
+      <div class="day-home">🦕 At Home: Fossil Stamping</div>
+      <div class="day-mom">💜 Mom: Herbal tea in silence after bedtime</div>
+    </div>
+
+    <!-- Jul 9 (Thu) - Tier 1 -->
+    <div class="day-cell">
+      <div class="day-num">9</div>
+      <span class="day-emoji">🎨</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">✂️ APR Crafty Kids Session</a></div>
+      <div class="day-sub">Grant Southside Center · 575 Livingston St · Guided crafts for toddlers · Register AVLREC.com · 828-259-5800</div>
+      <div class="day-sub" style="color:#E65100;font-weight:700;">+ APR Ice Cream Social "What's the Scoop?" today!</div>
+      <div class="day-home">🔭 At Home: Tube Binoculars</div>
+      <div class="day-mom">💜 Mom: Progressive muscle relaxation</div>
+    </div>
+
+    <!-- Jul 10 (Fri) - Tier 3 -->
+    <div class="day-cell">
+      <div class="day-num">10</div>
+      <span class="day-emoji">🥁</span>
+      <div class="tier-tag t3">Free · Community</div>
+      <div class="day-main t3"><a href="https://www.ashevilledrumcircle.com" target="_blank">🥁 Asheville Drum Circle</a></div>
+      <div class="day-sub">Pritchard Park, downtown · Every Friday at dusk · Kids LOVE IT · Bring towel to sit on · FREE!</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ APR Movies in the Park tonight!</div>
+      <div class="day-sub" style="color:#6A1B9A;font-weight:700;">+ WNC Nature Center Brews & Bears (5:30–8pm) <a href="https://wildwnc.org" style="color:inherit;">wildwnc.org</a></div>
+      <div class="day-home">🌈 At Home: Color Sorting</div>
+      <div class="day-mom">💜 Mom: Mindful hand moisturizing</div>
+    </div>
+
+    <!-- Jul 11 (Sat) - Tier 4 -->
+    <div class="day-cell">
+      <div class="day-num">11</div>
+      <span class="day-emoji">🏞️</span>
+      <div class="tier-tag t4">Day Trip</div>
+      <div class="day-main t4"><a href="https://www.dupontstaterecrationalforest.com" target="_blank">🌊 Hooker Falls</a></div>
+      <div class="day-sub">DuPont State Forest · Short 0.7mi hike · Safe swimming hole · Bring water shoes · Car snacks pack!</div>
+      <div class="day-sub" style="color:#E65100;font-weight:700;">+ The Big Crafty at Harrah's Cherokee Center (free Sunday entry tomorrow)</div>
+    </div>
+
+    <!-- Week 3 -->
+    <!-- Jul 12 (Sun) - Tier 4 / VBS note -->
+    <div class="day-cell">
+      <div class="day-num">12</div>
+      <span class="day-emoji">🌿</span>
+      <div class="tier-tag t4">Day Trip</div>
+      <div class="day-main t4"><a href="https://www.romanticasheville.com/walker-falls" target="_blank">🏔️ Walker Falls & Big Ivy Creek</a></div>
+      <div class="day-sub">Burnsville area · Scenic wading spot · Flat rocks for toddler play · Pack a picnic!</div>
+      <div class="day-sub" style="color:#7B1FA2;font-weight:700;">⛪ VBS WEEK STARTS: Trinity Baptist "Junkyard Redemption" Jul 12–17 · PreK4+ · tbcasheville.org</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">🎪 Big Crafty free entry today! Harrah's Cherokee Center</div>
+      <div class="day-home">🧊 At Home: Kinetic Sand bin</div>
+      <div class="day-mom">💜 Mom: Lemon water morning ritual</div>
+    </div>
+
+    <!-- Jul 13 (Mon) - Tier 1 -->
+    <div class="day-cell">
+      <div class="day-num">13</div>
+      <span class="day-emoji">🌳</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🎡 APR Park Hop Adventures</a></div>
+      <div class="day-sub">Mobile toddler play · Travels to different city parks · Check AVLREC.com for location · Ages 2–5</div>
+      <div class="day-home">🖼️ At Home: Tissue Paper Collage</div>
+      <div class="day-mom">💜 Mom: 10-min guided meditation (Insight Timer app)</div>
+    </div>
+
+    <!-- Jul 14 (Tue) - Tier 1 -->
+    <div class="day-cell">
+      <div class="day-num">14</div>
+      <span class="day-emoji">🛝</span>
+      <div class="tier-tag t1">Free</div>
+      <div class="day-main t1"><a href="https://www.ashevillenc.gov/parks" target="_blank">🎠 Tempie Avery Montford Ctr</a></div>
+      <div class="day-sub">34 Pearson Dr, Asheville · Shaded playground · Community garden nearby · Great toddler spot</div>
+      <div class="day-home">💧 At Home: Water Bead Sensory Bin</div>
+      <div class="day-mom">💜 Mom: Roll feet on tennis ball (3 mins)</div>
+    </div>
+
+    <!-- Jul 15 (Wed) - Tier 2 -->
+    <div class="day-cell">
+      <div class="day-num">15</div>
+      <span class="day-emoji">🦘</span>
+      <div class="tier-tag t2">Paid · Toddler Time!</div>
+      <div class="day-main t2"><a href="https://launchtrampoline.com" target="_blank">🏃 Launch Trampoline Park</a></div>
+      <div class="day-sub">247 Expo Center Dr (near Outlets) · "Toddler Time" AM session = no big kids on main courts · Ages 2–5 special area</div>
+      <div class="day-home">🚢 At Home: Foil Boats in the tub</div>
+      <div class="day-mom">💜 Mom: Read 5 pages of your book</div>
+    </div>
+
+    <!-- Jul 16 (Thu) - Tier 1 -->
+    <div class="day-cell">
+      <div class="day-num">16</div>
+      <span class="day-emoji">🌿</span>
+      <div class="tier-tag t1">Free</div>
+      <div class="day-main t1"><a href="https://www.ashevillenc.gov/parks" target="_blank">🌳 Kenilworth Park</a></div>
+      <div class="day-sub">Kenilworth neighborhood · Quiet playground + open field · Great for picnic · Shaded areas for moms!</div>
+      <div class="day-home">🙌 At Home: Shadow Puppets (flashlight show)</div>
+      <div class="day-mom">💜 Mom: 5 mins journaling – what's going well?</div>
+    </div>
+
+    <!-- Jul 17 (Fri) - Tier 3 / VBS last day Skyland starts -->
+    <div class="day-cell">
+      <div class="day-num">17</div>
+      <span class="day-emoji">🎬</span>
+      <div class="tier-tag t3">Free · Community</div>
+      <div class="day-main t3"><a href="https://www.ashevillenc.gov/parks" target="_blank">🎥 APR Movies in the Park</a></div>
+      <div class="day-sub">Pack Square Park · Starts at dusk · Free! · Bring blankets, snacks, bug spray · Kids fall asleep under the stars ⭐</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ Downtown After 5 Concert Series tonight! Pack Square</div>
+      <div class="day-sub" style="color:#7B1FA2;font-weight:700;">⛪ Skyland UMC VBS starts today (Jul 17–21) · skylandumc.com</div>
+      <div class="day-home">🎭 At Home: Paper Plate Masks</div>
+      <div class="day-mom">💜 Mom: Extra-long shower + favorite playlist</div>
+    </div>
+
+    <!-- Jul 18 (Sat) - Tier 4 -->
+    <div class="day-cell">
+      <div class="day-num">18</div>
+      <span class="day-emoji">🌊</span>
+      <div class="tier-tag t4">Day Trip</div>
+      <div class="day-main t4"><a href="https://www.romanticasheville.com/shope-creek" target="_blank">🏞️ Shope Creek Trail (Wading)</a></div>
+      <div class="day-sub">East Asheville · Flat trail to Shope Creek · Gentle wading for toddlers · Free · Bring water shoes + snacks</div>
+      <div class="day-sub" style="color:#E65100;font-weight:700;">+ APR Community Block Party today!</div>
+    </div>
+
+    <!-- Week 4 -->
+    <!-- Jul 19 (Sun) - Tier 4 -->
+    <div class="day-cell">
+      <div class="day-num">19</div>
+      <span class="day-emoji">🌸</span>
+      <div class="tier-tag t4">Day Trip</div>
+      <div class="day-main t4"><a href="https://www.ashevillenc.gov/parks" target="_blank">🌺 Azalea Park & Swannanoa River</a></div>
+      <div class="day-sub">Azalea Park, East Asheville · River access, picnic tables, playground · Free · Great morning outing!</div>
+      <div class="day-home">🎨 At Home: Sticky Wall Art (contact paper + shapes)</div>
+      <div class="day-mom">💜 Mom: 5 mins sun on your face outside</div>
+    </div>
+
+    <!-- Jul 20 (Mon) - Tier 1 APR -->
+    <div class="day-cell">
+      <div class="day-num">20</div>
+      <span class="day-emoji">🎯</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🎪 APR Tiny Tykes Play Date</a></div>
+      <div class="day-sub">Southside Center · 285 Livingston St · Indoor gym play: balls, mats, tunnels · Ages 0–5 · Register at AVLREC.com · 828-259-5800</div>
+      <div class="day-sub" style="font-size:0.68em;color:#2E7D32;font-weight:700;">💡 What is Tiny Tykes? APR sets up a full indoor gym — mats, soft balls, tunnels, balance beams. It's FREE structured play. Check AVLREC.com 30 days before to register!</div>
+      <div class="day-home">🍞 At Home: Playdough Bakery</div>
+      <div class="day-mom">💜 Mom: Relax your jaw & drop your shoulders</div>
+    </div>
+
+    <!-- Jul 21 (Tue) - Murphy-Oakley (was Carrier) -->
+    <div class="day-cell">
+      <div class="day-num">21</div>
+      <span class="day-emoji">🛝</span>
+      <div class="tier-tag t1">Free · Inclusive!</div>
+      <div class="day-main t1"><a href="https://www.ashevillenc.gov/parks" target="_blank">🎡 Murphy-Oakley Park</a></div>
+      <div class="day-sub">715 Fairview Rd, Asheville · Asheville's FIRST all-abilities inclusive playground · Fully fenced · Rubber surface · Serenity spot for moms · Slides, swings, musical instruments!</div>
+      <div class="day-home">🖌️ At Home: Sponge Painting</div>
+      <div class="day-mom">💜 Mom: Light a candle this evening</div>
+    </div>
+
+    <!-- Jul 22 (Wed) - Tier 2 -->
+    <div class="day-cell">
+      <div class="day-num">22</div>
+      <span class="day-emoji">🧠</span>
+      <div class="tier-tag t2">Paid · Sensory Safe</div>
+      <div class="day-main t2"><a href="https://werockthespectrumasheville.com" target="_blank">🌟 We Rock the Spectrum Kids' Gym</a></div>
+      <div class="day-sub">630 Hendersonville Rd · Sensory-safe indoor gym · Zip lines, swings, crash pads · Calm environment · Open play daily · All kids welcome</div>
+      <div class="day-home">🍝 At Home: Pasta Sorting (colors & shapes)</div>
+      <div class="day-mom">💜 Mom: 5 mins with eyes closed, no phone</div>
+    </div>
+
+    <!-- Jul 23 (Thu) - Tier 1 -->
+    <div class="day-cell">
+      <div class="day-num">23</div>
+      <span class="day-emoji">🏙️</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🎡 APR Toddler Takeover (Rotation)</a></div>
+      <div class="day-sub">Rotates city parks · Ages 2–5 · Organized stations · Check AVLREC.com · 828-259-5800 for location</div>
+      <div class="day-home">🎳 At Home: Tube Marble Run</div>
+      <div class="day-mom">💜 Mom: Facial massage with a spoon (seriously, it works)</div>
+    </div>
+
+    <!-- Jul 24 (Fri) - Pool + WNC Moth Night -->
+    <div class="day-cell">
+      <div class="day-num">24</div>
+      <span class="day-emoji">🏊</span>
+      <div class="tier-tag t3">$3 · Community Pool</div>
+      <div class="day-main t3"><a href="https://ashevillecitypools.com" target="_blank">🏊 Southside Community Center Pool</a></div>
+      <div class="day-sub">285 Livingston St · Open Mon–Fri 10am–7pm · $3/person · Toddler play zone + lounge deck · Changing rooms · May 23–Sep 7!</div>
+      <div class="day-sub" style="color:#6A1B9A;font-weight:700;">🦋 WNC Nature Center Moth Night tonight 8:30pm! wildwnc.org</div>
+      <div class="day-home">🟤 At Home: Oobleck Sensory Bin</div>
+      <div class="day-mom">💜 Mom: Listen to a podcast on the drive</div>
+    </div>
+
+    <!-- Jul 25 (Sat) - Tier 4 / Thomas -->
+    <div class="day-cell">
+      <div class="day-num">25</div>
+      <span class="day-emoji">🚂</span>
+      <div class="tier-tag t4">Special Day Out!</div>
+      <div class="day-main t4"><a href="https://www.gsmr.com" target="_blank">🚂 Day Out with Thomas</a></div>
+      <div class="day-sub">Great Smoky Mountains Railroad · Whittier, NC · ~1 hr drive · Book tickets in advance at gsmr.com · Toddler DREAM day! 🎉</div>
+    </div>
+
+    <!-- Week 5 start - Jul 26 (Sun) -->
+    <div class="day-cell">
+      <div class="day-num">26</div>
+      <span class="day-emoji">🌿</span>
+      <div class="tier-tag t4">Day Trip</div>
+      <div class="day-main t4"><a href="https://www.warren-wilson.edu" target="_blank">🏞️ Warren Wilson River Trails</a></div>
+      <div class="day-sub">701 Warren Wilson Rd, Swannanoa · Beautiful river access trails · Flat paths great for toddlers · Free + serene</div>
+    </div>
+
+    <!-- Jul 27 (Mon) -->
+    <div class="day-cell">
+      <div class="day-num">27</div>
+      <span class="day-emoji">🛝</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🌳 APR Park Hop Adventures</a></div>
+      <div class="day-sub">Mobile toddler play at rotating city parks · Check AVLREC.com for today's stop · 828-259-5800</div>
+      <div class="day-sub" style="color:#2E7D32;font-weight:700;">+ Jake Rusher Park (fully fenced playground backup option)</div>
+    </div>
+
+    <!-- Jul 28 (Tue) -->
+    <div class="day-cell">
+      <div class="day-num">28</div>
+      <span class="day-emoji">✂️</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">✂️ APR Crafty Kids Session</a></div>
+      <div class="day-sub">Check AVLREC.com for center location · Register 30 days before · 828-259-5800 · Guided art + crafts for toddlers</div>
+    </div>
+
+    <!-- Jul 29 (Wed) -->
+    <div class="day-cell">
+      <div class="day-num">29</div>
+      <span class="day-emoji">🤸</span>
+      <div class="tier-tag t2">Paid · Open Gym</div>
+      <div class="day-main t2"><a href="https://thelittlegym.com/south-asheville" target="_blank">🏋️ The Little Gym – S. Asheville</a></div>
+      <div class="day-sub">3344 Hendersonville Rd · "Funny Fridays" or Open Gym for non-members · Call ahead to confirm open gym time · Ages 0–6</div>
+    </div>
+
+    <!-- Jul 30 (Thu) -->
+    <div class="day-cell">
+      <div class="day-num">30</div>
+      <span class="day-emoji">🫧</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🫧 APR Foam Frenzy in the Park</a></div>
+      <div class="day-sub">Industrial foam machines fill the park — wear swimsuits! · Check AVLREC.com for park location · Massive fun for toddlers!</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ Mountain Dance & Folk Festival begins tonight! (Jul 30–Aug 1) · Downtown AVL</div>
+    </div>
+
+    <!-- Jul 31 (Fri) -->
+    <div class="day-cell">
+      <div class="day-num">31</div>
+      <span class="day-emoji">💦</span>
+      <div class="tier-tag t3">Free · Community</div>
+      <div class="day-main t3"><a href="https://www.ashevillenc.gov/parks" target="_blank">💧 Splasheville Splash Pad</a></div>
+      <div class="day-sub">Pack Square Park · 9am–8:30pm daily · Free · Sunscreen + towels + snacks · End-of-July celebration!</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ Asheville Drum Circle at Pritchard Park at dusk tonight!</div>
+    </div>
+
+    <!-- Aug 1 placeholder -->
+    <div class="day-cell" style="background:#F9F9F9;">
+      <div class="day-num" style="color:#ccc;">→ Aug</div>
+    </div>
+
+  </div><!-- end cal-grid -->
+
+  <div class="footer">
+    🌟 Register APR events at <strong>AVLREC.com</strong> or call <strong>828-259-5800</strong> · Pool info: <strong>ashevillecitypools.com</strong> · Events: <strong>exploreasheville.com</strong> · Family guide: <strong>macaronikid.com/asheville</strong>
+  </div>
+</div><!-- end page -->
+
+</body>
+</html>

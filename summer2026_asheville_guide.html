@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asheville Family Summer 2026 — Activities & Resources Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:#1A1A2E; --muted:#555; --white:#FFFDF7; --card:#fff;
+    --t1:#E8F5E9; --t1b:#1B5E20; --t1a:#2E7D32;
+    --t2:#FFF3E0; --t2b:#BF360C; --t2a:#E65100;
+    --t3:#E3F2FD; --t3b:#0D47A1; --t3a:#1565C0;
+    --t4:#F3E5F5; --t4b:#4A148C; --t4a:#6A1B9A;
+    --vbs:#FCE4EC; --vbsb:#880E4F; --vbsa:#C62828;
+    --divider:#F0F0F0;
+    --shadow:0 2px 12px rgba(0,0,0,0.08);
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Nunito',sans-serif; background:#F7F4EF; color:var(--ink); line-height:1.6; }
+  @media print { body{background:white;} .no-print{display:none;} }
+
+  .hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 40%, #f093fb 100%);
+    color: white;
+    padding: 48px 40px 36px;
+    text-align: center;
+  }
+  .hero h1 { font-family:'Fredoka One',cursive; font-size:2.8em; text-shadow:2px 2px 6px rgba(0,0,0,0.2); }
+  .hero p { font-size:1.1em; margin-top:8px; opacity:0.95; font-weight:600; }
+  .hero .emoji-row { font-size:2.2em; margin-top:12px; }
+
+  .toc {
+    background: white;
+    padding: 20px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 3px solid var(--divider);
+    justify-content: center;
+  }
+  .toc a {
+    font-size: 0.8em;
+    font-weight: 800;
+    padding: 6px 14px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: opacity 0.2s;
+  }
+  .toc a:hover { opacity: 0.75; }
+
+  main { max-width: 1080px; margin: 0 auto; padding: 32px 24px; }
+
+  section { margin-bottom: 40px; }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid currentColor;
+  }
+  .section-icon { font-size: 2em; }
+  .section-title { font-family:'Fredoka One',cursive; font-size:1.8em; }
+
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: var(--shadow);
+    border-left: 5px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
+  .card-name {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.15em;
+    margin-bottom: 4px;
+  }
+  .card-address {
+    font-size: 0.78em;
+    color: var(--muted);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .card-desc { font-size: 0.85em; line-height: 1.5; color: #333; margin-bottom: 10px; }
+  .card-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .badge {
+    font-size: 0.72em;
+    font-weight: 800;
+    padding: 2px 10px;
+    border-radius: 20px;
+  }
+  .card-link {
+    font-size: 0.8em;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 12px;
+    border-radius: 8px;
+    transition: opacity 0.2s;
+    color: white;
+  }
+  .card-link:hover { opacity: 0.85; }
+  .tip-box {
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 0.82em;
+    margin-top: 8px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  /* Tier colors */
+  .t1-section .section-title, .t1-section .section-header { color: var(--t1a); border-color: var(--t1a); }
+  .t1-card { border-color: var(--t1a); background: var(--t1); }
+  .t2-section .section-title, .t2-section .section-header { color: var(--t2a); border-color: var(--t2a); }
+  .t2-card { border-color: var(--t2a); background: var(--t2); }
+  .t3-section .section-title, .t3-section .section-header { color: var(--t3a); border-color: var(--t3a); }
+  .t3-card { border-color: var(--t3a); background: var(--t3); }
+  .t4-section .section-title, .t4-section .section-header { color: var(--t4a); border-color: var(--t4a); }
+  .t4-card { border-color: var(--t4a); background: var(--t4); }
+  .vbs-section .section-title, .vbs-section .section-header { color: var(--vbsa); border-color: var(--vbsa); }
+  .vbs-card { border-color: var(--vbsa); background: var(--vbs); }
+
+  .badge-free { background: #C8E6C9; color: #1B5E20; }
+  .badge-paid { background: #FFE0B2; color: #BF360C; }
+  .badge-ages { background: #E3F2FD; color: #0D47A1; }
+  .badge-drive { background: #F3E5F5; color: #4A148C; }
+  .badge-reg { background: #FFF9C4; color: #827717; }
+  .badge-tip { background: #E8F5E9; color: #1B5E20; }
+  .badge-date { background: #FCE4EC; color: #880E4F; }
+
+  .link-green { background: var(--t1a); }
+  .link-orange { background: var(--t2a); }
+  .link-blue { background: var(--t3a); }
+  .link-purple { background: var(--t4a); }
+  .link-red { background: var(--vbsa); }
+
+  /* Events timeline */
+  .timeline { list-style: none; padding: 0; }
+  .timeline li {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+    align-items: start;
+  }
+  .tl-date {
+    font-size: 0.78em;
+    font-weight: 800;
+    background: var(--ink);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 8px;
+    text-align: center;
+    line-height: 1.3;
+  }
+  .tl-content { font-size: 0.88em; line-height: 1.5; }
+  .tl-content a { color: var(--t3a); font-weight: 700; }
+  .tl-content strong { color: var(--ink); }
+
+  /* APR How-To box */
+  .how-to {
+    background: linear-gradient(135deg, #E8F5E9, #F1F8E9);
+    border: 2px solid var(--t1a);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+  }
+  .how-to h3 { font-family:'Fredoka One',cursive; color: var(--t1a); font-size:1.3em; margin-bottom:12px; }
+  .how-to ol { padding-left: 20px; font-size: 0.9em; line-height: 1.8; }
+  .how-to .highlight { background: white; border-radius: 8px; padding: 8px 12px; margin-top: 10px; font-size: 0.85em; font-weight: 700; color: var(--t1b); }
+
+  /* Pool box */
+  .pool-box {
+    background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+    border: 2px solid var(--t3a);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+  }
+  .pool-box h3 { font-family:'Fredoka One',cursive; color: var(--t3a); font-size:1.2em; margin-bottom:8px; }
+  .pool-box table { width: 100%; border-collapse: collapse; font-size: 0.82em; margin-top: 8px; }
+  .pool-box th { background: var(--t3a); color: white; padding: 6px 10px; text-align: left; }
+  .pool-box td { padding: 6px 10px; border-bottom: 1px solid #90CAF9; }
+  .pool-box tr:nth-child(even) td { background: rgba(255,255,255,0.5); }
+
+  .footer-doc {
+    background: linear-gradient(135deg, #1A1A2E, #16213E);
+    color: white;
+    padding: 32px 40px;
+    text-align: center;
+    margin-top: 40px;
+  }
+  .footer-doc h3 { font-family:'Fredoka One',cursive; font-size:1.6em; margin-bottom:12px; }
+  .footer-doc p { font-size:0.9em; opacity:0.85; line-height:1.8; }
+  .footer-doc a { color: #FFD54F; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>☀️ Asheville Family Summer 2026</h1>
+  <p>Activities Guide — Parks · Museums · APR Programs · Pools · VBS · Community Events</p>
+  <div class="emoji-row">🌻 🛝 🏊 🥁 🎪 🐻 🍎 🦋</div>
+</div>
+
+<nav class="toc no-print">
+  <a href="#apr" style="background:#E8F5E9;color:#1B5E20;">🎪 APR Free Programs</a>
+  <a href="#pools" style="background:#E3F2FD;color:#0D47A1;">🏊 Pools & Splash</a>
+  <a href="#paid" style="background:#FFF3E0;color:#BF360C;">🏠 Paid Indoor Venues</a>
+  <a href="#parks" style="background:#F3E5F5;color:#4A148C;">🌿 Parks & Playgrounds</a>
+  <a href="#daytrips" style="background:#E8EAF6;color:#283593;">🏔️ Day Trips & Nature</a>
+  <a href="#events" style="background:#FCE4EC;color:#880E4F;">📅 Community Events</a>
+  <a href="#vbs" style="background:#FFF9C4;color:#827717;">✝️ VBS Options</a>
+  <a href="#resources" style="background:#F1F8E9;color:#33691E;">🔗 Resources</a>
+</nav>
+
+<main>
+
+<!-- ===== SECTION 1: APR ===== -->
+<section class="t1-section" id="apr">
+  <div class="section-header">
+    <div class="section-icon">🎪</div>
+    <div class="section-title">Asheville Parks & Rec (APR) — FREE Programs</div>
+  </div>
+
+  <div class="how-to">
+    <h3>⭐ How to Register for APR Programs (IMPORTANT!)</h3>
+    <ol>
+      <li>Go to <strong><a href="https://www.avlrec.com" target="_blank">AVLREC.com</a></strong> — this is the official APR registration portal.</li>
+      <li>Search by program name (e.g., "Tiny Tykes" or "Magnificent Messes").</li>
+      <li>Registration opens exactly <strong>30 days before</strong> each event date.</li>
+      <li>Popular events like Magnificent Messes <strong>sell out within hours</strong> — set a calendar reminder for the exact moment registration opens!</li>
+      <li>If you miss online registration, call <strong>828-259-5800</strong> to ask about waitlists or walk-in availability.</li>
+      <li>Have questions? Email <strong>parks@ashevillenc.gov</strong></li>
+    </ol>
+    <div class="highlight">💡 PRO TIP: Many APR events are location-specific but rotate. Always confirm the LOCATION for that specific date at AVLREC.com — don't assume it's the same place every time!</div>
+  </div>
+
+  <div class="card-grid">
+
+    <div class="card t1-card">
+      <div class="card-name">⭐ Tiny Tykes Play Dates</div>
+      <div class="card-address">📍 Stephens-Lee Center (30 George Washington Carver Ave) or Southside Center (285 Livingston St)</div>
+      <div class="card-desc">APR staff transform the community center gym into an indoor toddler playground: soft mats, foam balls, balance beams, climbing tunnels, hula hoops, and push toys. Completely supervised, completely free. One of the most valuable programs in Asheville for families with toddlers.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">Ages 0–5</span>
+        <span class="badge badge-reg">⚠️ Register at AVLREC.com</span>
+        <span class="badge badge-tip">Indoors = hot-day rescue!</span>
+      </div>
+      <div class="tip-box" style="background:#E8F5E9;color:#1B5E20;">📅 Summer 2026 dates: Check AVLREC.com. Rotates between Stephens-Lee and Southside — verify location each time!</div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 Register at AVLREC.com</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">⭐ Magnificent Messes (SENSORY ART)</div>
+      <div class="card-address">📍 Location rotates — check AVLREC.com</div>
+      <div class="card-desc">The #1 most popular APR summer program. An outdoor messy art session where kids play with mud, finger paint, bubble foam, slime, shaving cream, and more. APR hoses everyone down at the end — cleanup is included! Toddlers are in absolute heaven. Parents love it too.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">Ages 0–6</span>
+        <span class="badge badge-reg">⚠️ Register IMMEDIATELY when window opens</span>
+      </div>
+      <div class="tip-box" style="background:#FFE0B2;color:#BF360C;">⚠️ WEAR SWIMSUITS + OLD CLOTHES. Bring a complete change of clothes. This SELLS OUT within hours of registration opening at AVLREC.com (30 days before event)!</div>
+      <div class="tip-box" style="background:#E8F5E9;color:#1B5E20;">📅 2026 dates: August 17 + August 31</div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 Register at AVLREC.com</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🎡 APR Park Hop Adventures</div>
+      <div class="card-address">📍 Rotating city parks — check AVLREC.com</div>
+      <div class="card-desc">A mobile play program where APR brings activities and equipment to different city parks throughout the summer. Organized activities, play stations, and outdoor fun for toddlers. Think of it as a traveling playground party.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">Ages 2–5</span>
+        <span class="badge badge-reg">Check AVLREC.com for location</span>
+      </div>
+      <div class="tip-box" style="background:#E8F5E9;color:#1B5E20;">📅 2026 dates: June 15, June 29, July 13, July 27, August 10 — confirm at AVLREC.com</div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 Check AVLREC.com</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">💦 APR Summer Splash Water Days</div>
+      <div class="card-address">📍 Rotates: Shiloh, Grant Southside, or Malvern Hills Centers</div>
+      <div class="card-desc">Inflatable water slides and lawn sprinklers set up at community centers. Pure summer joy for toddlers. Bring swimsuits, sunscreen, and towels. One of the coolest summer programs APR offers.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">All Ages</span>
+        <span class="badge badge-reg">Check AVLREC.com for dates & location</span>
+      </div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 AVLREC.com</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🫧 APR Foam Frenzy</div>
+      <div class="card-address">📍 Location rotates — check AVLREC.com</div>
+      <div class="card-desc">Industrial foam machines fill an outdoor area with mountains of foam bubbles. Toddlers go absolutely wild. Wear swimsuits and don't bring anything you don't want covered in foam. This one is pure chaos in the best possible way.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">All Ages</span>
+      </div>
+      <div class="tip-box" style="background:#E8F5E9;color:#1B5E20;">📅 2026 dates: July 30 + August 2 — confirm at AVLREC.com</div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 AVLREC.com</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🏙️ APR Toddler Takeover</div>
+      <div class="card-address">📍 Rotates through city parks</div>
+      <div class="card-desc">APR organizes structured play stations at city parks targeted specifically at ages 2–5. Different activities each time: bubbles, water play, movement games, and outdoor crafts. Casual — no formal registration required for all dates, but check AVLREC.com.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">Ages 2–5</span>
+        <span class="badge badge-reg">Check AVLREC.com for parks</span>
+      </div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 AVLREC.com</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">✂️ APR Crafty Kids Sessions</div>
+      <div class="card-address">📍 Grant Southside Center (575 Livingston St) and others</div>
+      <div class="card-desc">Guided art and craft sessions for toddlers at community centers. Each session has a theme — expect paint, glue, paper, stamps, and sensory materials. A great rainy-day or hot-day option.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">Ages 2–5</span>
+        <span class="badge badge-reg">Register AVLREC.com</span>
+      </div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 AVLREC.com · ☎️ 828-259-5800</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🎬 APR Movies in the Park</div>
+      <div class="card-address">📍 Pack Square Park, Downtown Asheville</div>
+      <div class="card-desc">Free outdoor movies on a large screen in Pack Square Park. Starts at dusk. Bring blankets, pillows, and snacks. Little ones often fall asleep under the stars — which is adorable. Great community night out.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">All Ages</span>
+      </div>
+      <div class="tip-box" style="background:#E8F5E9;color:#1B5E20;">📅 2026 dates: July 10 + July 17 + August 14 — confirm at AVLREC.com</div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 AVLREC.com</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🏊 APR Tiny Tykes Triathlon</div>
+      <div class="card-address">📍 Pack Square Park</div>
+      <div class="card-desc">A fun toddler-sized triathlon! Kids "run" a short course, pedal balance bikes, and finish with a splash activity. Designed for ages 2–5. No pressure, all fun. A super memorable summer morning.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">Ages 2–5</span>
+      </div>
+      <div class="tip-box" style="background:#E8F5E9;color:#1B5E20;">📅 2026 date: August 7 — confirm at AVLREC.com</div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 AVLREC.com</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🎨 APR Magnificent Messes #2 + Fall Play & Learn</div>
+      <div class="card-address">📍 Check AVLREC.com</div>
+      <div class="card-desc">Second Magnificent Messes of the summer on August 31. Plus, APR Fall Play & Learn registration opens around August 25 — start planning your fall activities!</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-reg">Register AVLREC.com</span>
+      </div>
+      <a href="https://www.avlrec.com" class="card-link link-green" target="_blank">🔗 AVLREC.com</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SECTION 2: POOLS ===== -->
+<section class="t3-section" id="pools">
+  <div class="section-header">
+    <div class="section-icon">🏊</div>
+    <div class="section-title">Swimming — Pools, Splash Pads & Lakes</div>
+  </div>
+
+  <div class="pool-box">
+    <h3>🌊 2026 Pool Season Summary (Post-Hurricane Helene Repairs)</h3>
+    <table>
+      <tr><th>Pool</th><th>Open Dates</th><th>Hours</th><th>Cost</th><th>Notes</th></tr>
+      <tr><td><strong>Southside Community Pool</strong> (285 Livingston St)</td><td>May 23–Sep 7</td><td>M–F 10am–7pm · Sat 11–7 · Sun 12–7</td><td>$3/person</td><td>⭐ Only city pool open 2026 · Toddler zone!</td></tr>
+      <tr><td>Hominy Valley Pool (County)</td><td>May 23–Aug 9</td><td>M–F 11:30–5 · Sat 11–6 · Sun 1–6 · Tue/Thu til 7pm</td><td>$4/person</td><td>Closes early Aug 9</td></tr>
+      <tr><td>Erwin Pool (County)</td><td>May 23–Sep 7</td><td>M–F 11:30–5 · Sat 11–6 · Sun 1–6 · Tue/Thu til 7pm</td><td>$4/person</td><td>Extended season</td></tr>
+      <tr><td>Cane Creek Pool (County)</td><td>May 23–Aug 9</td><td>Standard hours</td><td>$4/person</td><td>County pool</td></tr>
+      <tr><td>North Buncombe Pool (County)</td><td>May 23–Aug 9</td><td>Standard hours</td><td>$4/person</td><td>County pool</td></tr>
+      <tr><td>Owen Pool (County)</td><td>May 23–Aug 9</td><td>Standard hours</td><td>$4/person</td><td>County pool</td></tr>
+      <tr><td><strong>Splasheville Splash Pad</strong></td><td>Seasonal · FREE</td><td>9am–8:30pm daily</td><td>FREE</td><td>Pack Square Park · Downtown AVL</td></tr>
+      <tr><td>Lake Powhatan Beach</td><td>Summer season</td><td>Daylight hours</td><td>Small fee</td><td>Lifeguard! Sandy beach. Bent Creek Forest</td></tr>
+    </table>
+    <div style="font-size:0.78em;margin-top:8px;color:#1565C0;font-weight:700;">📞 Pool info hotline: 828-348-4770 · 🔗 <a href="https://ashevillecitypools.com" target="_blank">ashevillecitypools.com</a> · Buncombe County pools: <a href="https://www.buncombecounty.org" target="_blank">buncombecounty.org</a></div>
+  </div>
+
+  <div class="card-grid">
+    <div class="card t3-card">
+      <div class="card-name">💧 Splasheville Splash Pad</div>
+      <div class="card-address">📍 Pack Square Park, Downtown Asheville, NC 28801</div>
+      <div class="card-desc">The free outdoor splash pad right in the heart of downtown Asheville. Jets, sprays, and water features for toddlers to run through. Open daily from 9am–8:30pm throughout summer. No changing rooms on-site — bring a towel and a bag for wet clothes.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">All Ages</span>
+        <span class="badge badge-tip">9am–8:30pm daily</span>
+      </div>
+      <a href="https://www.ashevillenc.gov/parks" class="card-link link-blue" target="_blank">🔗 ashevillenc.gov/parks</a>
+    </div>
+
+    <div class="card t3-card">
+      <div class="card-name">🏊 Southside Community Center Pool</div>
+      <div class="card-address">📍 Dr. Wesley Grant Sr. Southside Community Center, 285 Livingston St, Asheville</div>
+      <div class="card-desc">The ONLY City of Asheville public pool open in 2026 (others still being repaired post-Helene). Has a dedicated toddler play zone, lounge deck, picnic tables, restrooms, and changing rooms. Well run and family-friendly.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">$3/person</span>
+        <span class="badge badge-ages">All Ages</span>
+        <span class="badge badge-tip">May 23–Sep 7</span>
+        <span class="badge badge-tip">Toddler zone!</span>
+      </div>
+      <a href="https://ashevillecitypools.com" class="card-link link-blue" target="_blank">🔗 ashevillecitypools.com</a>
+    </div>
+
+    <div class="card t3-card">
+      <div class="card-name">🏖️ Lake Powhatan Swimming Beach</div>
+      <div class="card-address">📍 Bent Creek Experimental Forest, off NC-191, Asheville</div>
+      <div class="card-desc">Sandy beach with lifeguard on duty, swimming area, and picnic spots in a beautiful forest setting. One of the nicest toddler-friendly swimming spots near Asheville. Fills up on weekends — go early!</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Small rec fee</span>
+        <span class="badge badge-ages">All Ages</span>
+        <span class="badge badge-tip">Lifeguard on duty!</span>
+      </div>
+      <a href="https://www.fs.usda.gov" class="card-link link-blue" target="_blank">🔗 fs.usda.gov (search Lake Powhatan)</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 3: PAID INDOOR VENUES ===== -->
+<section class="t2-section" id="paid">
+  <div class="section-header">
+    <div class="section-icon">🏠</div>
+    <div class="section-title">Paid Indoor Venues — Worth Every Penny!</div>
+  </div>
+
+  <div class="card-grid">
+
+    <div class="card t2-card">
+      <div class="card-name">🎪 Mountain Play Lodge</div>
+      <div class="card-address">📍 3389 Hendersonville Rd, Arden, NC 28704</div>
+      <div class="card-desc">Asheville's premier indoor soft play facility. Features a massive two-story soft play structure with slides, a "mini-town" for roleplay (grocery store, fire station, etc.), baby/toddler zone, and themed playhouses. Air-conditioned. Perfect on hot or rainy days. Kids 4–7 absolutely love it.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Paid Admission</span>
+        <span class="badge badge-ages">Ages 0–7</span>
+        <span class="badge badge-tip">Hot day rescue!</span>
+      </div>
+      <div class="tip-box" style="background:#FFF3E0;color:#BF360C;">💡 Check the website for session times and pricing. Usually sold in 2-hour blocks. Socks required (bring your own to save $)!</div>
+      <a href="https://mountainplaylodge.com" class="card-link link-orange" target="_blank">🔗 mountainplaylodge.com</a>
+    </div>
+
+    <div class="card t2-card">
+      <div class="card-name">🧪 Hands On! Children's Museum</div>
+      <div class="card-address">📍 318 N Main St, Hendersonville, NC 28792</div>
+      <div class="card-desc">Worth the 30-minute drive to Hendersonville! Features a massive LEGO ramp where kids can race cars down different slopes, a full pretend grocery store, water table, science experiments, art studio, and outdoor adventure area. STEM-focused. One of WNC's best children's museums for toddlers through age 10.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Paid Admission</span>
+        <span class="badge badge-ages">Ages 0–10</span>
+        <span class="badge badge-drive">~30 min drive</span>
+      </div>
+      <div class="tip-box" style="background:#FFF3E0;color:#BF360C;">💡 Plan 2–3 hours minimum. Check handsonwnc.org for admission pricing and any special events!</div>
+      <a href="https://handsonwnc.org" class="card-link link-orange" target="_blank">🔗 handsonwnc.org</a>
+    </div>
+
+    <div class="card t2-card">
+      <div class="card-name">🌟 We Rock the Spectrum Kids' Gym</div>
+      <div class="card-address">📍 630 Hendersonville Rd, Asheville, NC 28803</div>
+      <div class="card-desc">A sensory-safe indoor gym designed for ALL children, with special focus on kids with sensory processing differences. Features zip lines, therapy swings, crash pad pits, climbing structures, and calm sensory areas. Unlike standard gyms, the environment is designed to be inclusive and calming. Open play available most days.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Open Play Fee</span>
+        <span class="badge badge-ages">All Ages</span>
+        <span class="badge badge-tip">Sensory-inclusive!</span>
+      </div>
+      <a href="https://werockthespectrumasheville.com" class="card-link link-orange" target="_blank">🔗 werockthespectrumasheville.com</a>
+    </div>
+
+    <div class="card t2-card">
+      <div class="card-name">🤸 The Little Gym – South Asheville</div>
+      <div class="card-address">📍 3344 Hendersonville Rd, Asheville, NC 28803</div>
+      <div class="card-desc">Children's gym offering structured classes AND "Open Gym" times for non-members. Look for "Funny Fridays" events and open gym hours. Features gymnastics equipment, tumbling mats, and structured movement play for ages 0–6.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Open Gym Fee</span>
+        <span class="badge badge-ages">Ages 0–6</span>
+        <span class="badge badge-tip">Call ahead for Open Gym hours!</span>
+      </div>
+      <div class="tip-box" style="background:#FFE0B2;color:#BF360C;">⚠️ CALL FIRST to confirm Open Gym times — they change! Don't just show up.</div>
+      <a href="https://thelittlegym.com/south-asheville" class="card-link link-orange" target="_blank">🔗 thelittlegym.com</a>
+    </div>
+
+    <div class="card t2-card">
+      <div class="card-name">🦘 Launch Trampoline Park</div>
+      <div class="card-address">📍 247 Expo Center Dr, Asheville, NC 28806 (near the Outlets)</div>
+      <div class="card-desc">Trampoline park with a dedicated "Toddler Time" morning session where older kids are NOT allowed on the main courts. This dedicated toddler time makes it actually safe and enjoyable for littles. Great for burning energy on rainy or scorching days.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Toddler Time pricing</span>
+        <span class="badge badge-ages">Ages 2–5 (Toddler Time)</span>
+        <span class="badge badge-tip">AM Toddler Time only!</span>
+      </div>
+      <div class="tip-box" style="background:#FFE0B2;color:#BF360C;">⚠️ Toddler Time is morning hours only. Call ahead to confirm the exact time slot before you go!</div>
+      <a href="https://launchtrampoline.com" class="card-link link-orange" target="_blank">🔗 launchtrampoline.com</a>
+    </div>
+
+    <div class="card t2-card">
+      <div class="card-name">🏃 Sky Zone Trampoline Park</div>
+      <div class="card-address">📍 1836 Hendersonville Rd, Asheville, NC 28803</div>
+      <div class="card-desc">Similar to Launch, Sky Zone offers "Little Jumpers" morning hours dedicated to toddlers. Features a toddler-specific jump zone separate from the main courts. Check their website for Little Jumpers pricing and schedule.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Little Jumpers pricing</span>
+        <span class="badge badge-ages">Ages 2–5 (Little Jumpers)</span>
+      </div>
+      <div class="tip-box" style="background:#FFE0B2;color:#BF360C;">⚠️ Little Jumpers = AM hours. Confirm times at skyzone.com/asheville before going!</div>
+      <a href="https://www.skyzone.com/asheville" class="card-link link-orange" target="_blank">🔗 skyzone.com/asheville</a>
+    </div>
+
+    <div class="card t2-card">
+      <div class="card-name">🌋 Asheville Museum of Science (AMOS)</div>
+      <div class="card-address">📍 43 Patton Ave, Downtown Asheville, NC 28801</div>
+      <div class="card-desc">A small but excellent hands-on science museum focused on minerals, fossils, geology, and STEAM learning. The small scale is actually a PLUS for toddlers — they don't get overwhelmed and can interact with everything. Plan 1–2 hours.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Paid Admission</span>
+        <span class="badge badge-ages">All Ages</span>
+        <span class="badge badge-tip">Downtown parking available</span>
+      </div>
+      <a href="https://www.ashevillemuseumofscience.org" class="card-link link-orange" target="_blank">🔗 ashevillemuseumofscience.org</a>
+    </div>
+
+    <div class="card t2-card">
+      <div class="card-name">🛍️ Free-ish: Asheville Outlets Playground</div>
+      <div class="card-address">📍 800 Brevard Rd, Asheville, NC 28806</div>
+      <div class="card-desc">Free outdoor fenced-in play area at the Asheville Outlets. Great option to pair with a visit to Launch Trampoline Park nearby. Also: Asheville Mall has a standard indoor soft play area near the food court for a quick toddler outlet.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">Toddlers</span>
+        <span class="badge badge-tip">Pair with Launch Trampoline!</span>
+      </div>
+      <a href="https://www.premiumoutlets.com/outlet/asheville" class="card-link link-orange" target="_blank">🔗 premiumoutlets.com/asheville</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SECTION 4: LOCAL PARKS ===== -->
+<section class="t1-section" id="parks">
+  <div class="section-header">
+    <div class="section-icon">🌿</div>
+    <div class="section-title">Asheville Area Parks & Playgrounds (Free!)</div>
+  </div>
+
+  <div class="card-grid">
+
+    <div class="card t1-card">
+      <div class="card-name">⭐ Murphy-Oakley Park — ALL-ABILITIES INCLUSIVE!</div>
+      <div class="card-address">📍 715 Fairview Rd, Asheville, NC 28803 (East Asheville)</div>
+      <div class="card-desc">Asheville's FIRST all-abilities inclusive playground, opened 2024. Fully fenced (toddler escape-proof!). Non-slip rubberized surface so falls don't hurt. Features slides, climbing structures, spinning and sensory play, musical instruments you can actually play, designated cognitive play areas, and a "Serenity Spot" — a quiet corner specifically for caregivers and children who need a break from stimulation. A genuine gem.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-ages">All Ages · All Abilities</span>
+        <span class="badge badge-tip">Fully fenced!</span>
+        <span class="badge badge-tip">Restrooms on-site</span>
+      </div>
+      <div class="tip-box" style="background:#FFE0B2;color:#BF360C;">⚠️ Limited shade — plan morning visits and bring sunscreen, hats, and water!</div>
+      <a href="https://www.ashevillenc.gov/parks" class="card-link link-green" target="_blank">🔗 ashevillenc.gov/parks</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🌳 Jake Rusher Park</div>
+      <div class="card-address">📍 Check city parks map at ashevillenc.gov for exact address</div>
+      <div class="card-desc">Fully fenced playground — one of the best parks for toddlers who are escape artists! Great equipment, open field, and a community feel. Bring bubbles and chalk for extra fun.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-tip">Fully fenced!</span>
+      </div>
+      <a href="https://www.ashevillenc.gov/parks" class="card-link link-green" target="_blank">🔗 ashevillenc.gov/parks</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🎠 Tempie Avery Montford Community Center</div>
+      <div class="card-address">📍 34 Pearson Dr, Asheville, NC 28801 (Montford neighborhood)</div>
+      <div class="card-desc">Playground with good shade coverage plus a beautiful community garden to walk through. The Montford neighborhood is charming — great for a morning outing that includes a short stroll. Bring snacks and enjoy the garden.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-tip">Good shade!</span>
+      </div>
+      <a href="https://www.ashevillenc.gov/parks" class="card-link link-green" target="_blank">🔗 ashevillenc.gov/parks</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🌿 Kenilworth Park</div>
+      <div class="card-address">📍 Kenilworth neighborhood, Asheville, NC 28803</div>
+      <div class="card-desc">Quiet neighborhood park with a toddler-friendly playground, large open field for running, and shaded seating for moms. Perfect weekday morning spot when you want somewhere calm and not crowded. Great picnic location.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-tip">Quiet + shaded seating</span>
+      </div>
+      <a href="https://www.ashevillenc.gov/parks" class="card-link link-green" target="_blank">🔗 ashevillenc.gov/parks</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🌺 Azalea Park & Swannanoa River Access</div>
+      <div class="card-address">📍 Azalea Rd, East Asheville, NC 28803</div>
+      <div class="card-desc">River-access park in East Asheville with picnic tables, playground, and direct access to the Swannanoa River for wading. Beautiful setting especially in the morning light. Great for a relaxed river play session.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-tip">River wading for littles!</span>
+      </div>
+      <a href="https://www.ashevillenc.gov/parks" class="card-link link-green" target="_blank">🔗 ashevillenc.gov/parks</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🌿 Lake Julian Park (Picnics + Fishing)</div>
+      <div class="card-address">📍 4 Julian Lane, Arden, NC 28704</div>
+      <div class="card-desc">Beautiful county park with open fields, a fishing pier, picnic pavilion, and paddle boat rentals. Important: swimming is NOT permitted in the lake. But the grounds are gorgeous and kids love watching the ducks and the paddle boats.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">Free grounds (parking fee may apply)</span>
+        <span class="badge badge-tip">No swimming in lake</span>
+      </div>
+      <a href="https://www.buncombecounty.org/parks" class="card-link link-green" target="_blank">🔗 buncombecounty.org/parks</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🌸 NC Arboretum — Playing Woods</div>
+      <div class="card-address">📍 100 Frederick Law Olmsted Way, Asheville, NC 28806</div>
+      <div class="card-desc">The "Playing Woods" nature discovery area at the NC Arboretum is a magical toddler space with logs to climb, rocks to investigate, and sticks to collect. Free for children. Accessible paved paths throughout. The ecoEXPLORE passport program lets kids earn discoveries as they explore. One of the most beautiful spots in all of Asheville.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE for kids · $12 parking</span>
+        <span class="badge badge-ages">All Ages</span>
+        <span class="badge badge-tip">ecoEXPLORE program!</span>
+      </div>
+      <a href="https://www.ncarboretum.org" class="card-link link-green" target="_blank">🔗 ncarboretum.org</a>
+    </div>
+
+    <div class="card t1-card">
+      <div class="card-name">🏞️ Hominy Creek River Park</div>
+      <div class="card-address">📍 Off Sandhill Rd, Asheville, NC 28806</div>
+      <div class="card-desc">River access park with easy trails, picnic areas, and gentle wading spots perfect for toddlers. Less crowded than the more famous spots. A great local find for river play.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-tip">River wading!</span>
+      </div>
+      <a href="https://www.ashevillenc.gov/parks" class="card-link link-green" target="_blank">🔗 ashevillenc.gov/parks</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SECTION 5: DAY TRIPS ===== -->
+<section class="t4-section" id="daytrips">
+  <div class="section-header">
+    <div class="section-icon">🏔️</div>
+    <div class="section-title">Day Trips & Nature Adventures</div>
+  </div>
+
+  <div class="card-grid">
+
+    <div class="card t4-card">
+      <div class="card-name">🌊 Sliding Rock — Natural Waterslide!</div>
+      <div class="card-address">📍 Pisgah National Forest, near Brevard, NC 28712 (~40 min from AVL)</div>
+      <div class="card-desc">A famous 60-foot natural rock waterslide into a cold mountain pool. Lifeguards on duty during summer. Incredible WNC experience. Toddlers should be carried on the rock — adults go first, hold little ones. Water shoes essential. Go early on weekdays to beat the crowds.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">$5/car</span>
+        <span class="badge badge-drive">~40 min from Asheville</span>
+        <span class="badge badge-tip">Lifeguards on duty in summer!</span>
+      </div>
+      <a href="https://www.fs.usda.gov" class="card-link link-purple" target="_blank">🔗 fs.usda.gov (search Sliding Rock)</a>
+    </div>
+
+    <div class="card t4-card">
+      <div class="card-name">🌊 Looking Glass Falls</div>
+      <div class="card-address">📍 Pisgah National Forest, US-276, near Brevard, NC (~40 min)</div>
+      <div class="card-desc">A spectacular 60-foot roadside waterfall you can view with zero hiking required. Pull over, walk 30 steps, and you're face-to-face with one of NC's most beautiful falls. Can be combined with Sliding Rock into one amazing half-day trip.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-drive">~40 min from Asheville</span>
+        <span class="badge badge-tip">Pair with Sliding Rock!</span>
+      </div>
+      <a href="https://www.fs.usda.gov" class="card-link link-purple" target="_blank">🔗 fs.usda.gov (search Looking Glass Falls)</a>
+    </div>
+
+    <div class="card t4-card">
+      <div class="card-name">🏔️ Graveyard Fields Lower Falls</div>
+      <div class="card-address">📍 Blue Ridge Parkway milepost 418.8 (~50 min from AVL)</div>
+      <div class="card-desc">One of the most spectacular easy hikes in WNC. 1.5-mile round trip to a 60-foot waterfall with a cold wading pool below. The waterfall pool is one of WNC's most beautiful swimming spots. Trail is NOT stroller-friendly — bring a toddler carrier backpack.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-drive">~50 min from Asheville</span>
+        <span class="badge badge-tip">Carrier required, no strollers!</span>
+      </div>
+      <div class="tip-box" style="background:#F3E5F5;color:#4A148C;">⚠️ Parking lot fills early on summer weekends. Arrive before 9am or go on a weekday!</div>
+      <a href="https://www.fs.usda.gov" class="card-link link-purple" target="_blank">🔗 fs.usda.gov (search Graveyard Fields)</a>
+    </div>
+
+    <div class="card t4-card">
+      <div class="card-name">🌊 Hooker Falls — DuPont State Forest</div>
+      <div class="card-address">📍 DuPont State Recreational Forest, near Brevard, NC (~45 min)</div>
+      <div class="card-desc">A beautiful 0.7-mile flat hike to a waterfall with a safe swimming hole at the base. One of the most toddler-accessible waterfall hikes in WNC. The swimming hole below the falls is calm and shallow enough for little ones with supervision. Water shoes recommended.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-drive">~45 min from Asheville</span>
+        <span class="badge badge-tip">Flat trail! Toddler-accessible.</span>
+      </div>
+      <a href="https://dupontstaterecrationalforest.com" class="card-link link-purple" target="_blank">🔗 dupontstaterecrationalforest.com</a>
+    </div>
+
+    <div class="card t4-card">
+      <div class="card-name">🏞️ Shope Creek Trail (Wading)</div>
+      <div class="card-address">📍 East Asheville, off Swannanoa River Rd area</div>
+      <div class="card-desc">An easy East Asheville trail leading to Shope Creek — flat rocks perfect for toddler wading and creek play. Close to town, free, and less crowded than the mountain spots. A great weekday outing.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE</span>
+        <span class="badge badge-tip">Easy flat trail + creek wading</span>
+      </div>
+      <a href="https://www.romanticasheville.com" class="card-link link-purple" target="_blank">🔗 romanticasheville.com (search Shope Creek)</a>
+    </div>
+
+    <div class="card t4-card">
+      <div class="card-name">🌊 Lake Lure Beach</div>
+      <div class="card-address">📍 Lake Lure, NC 28746 (~45 min from Asheville)</div>
+      <div class="card-desc">A stunning mountain lake with a sandy beach, swimming area, and paddle/boat rentals. One of the most beautiful lakes in the Southeast. The beach area is family-friendly with calm waters perfect for toddlers near the shore. Popular on weekends.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Beach admission fee</span>
+        <span class="badge badge-drive">~45 min from Asheville</span>
+      </div>
+      <a href="https://www.lakelure.com" class="card-link link-purple" target="_blank">🔗 lakelure.com</a>
+    </div>
+
+    <div class="card t4-card">
+      <div class="card-name">🕌 Linville Caverns</div>
+      <div class="card-address">📍 US Hwy 221, Marion, NC 28752 (~1 hr from Asheville)</div>
+      <div class="card-desc">Underground cave tour through genuine caverns — always 52°F inside year-round. Kids love the cave formations, the darkness (with guide flashlights), and the mystery of underground exploration. Kids 4+ tend to be most engaged. Guided tours run throughout the day.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Admission required</span>
+        <span class="badge badge-drive">~1 hour from Asheville</span>
+        <span class="badge badge-tip">Bring a sweater! 52°F inside.</span>
+      </div>
+      <a href="https://linvillecaverns.com" class="card-link link-purple" target="_blank">🔗 linvillecaverns.com</a>
+    </div>
+
+    <div class="card t4-card">
+      <div class="card-name">🚂 Day Out with Thomas — Great Smoky Mountains Railroad</div>
+      <div class="card-address">📍 226 Everett St, Bryson City, NC 28713 (~1 hr from Asheville)</div>
+      <div class="card-desc">A special ticketed event at the Great Smoky Mountains Railroad where kids ride a real train with Thomas the Tank Engine. One of the most magical toddler experiences in all of WNC. Book tickets WELL in advance — this sells out.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">Ticketed event · Book early!</span>
+        <span class="badge badge-drive">~1 hour from Asheville</span>
+        <span class="badge badge-tip">Thomas fans: BUCKET LIST event!</span>
+      </div>
+      <a href="https://www.gsmr.com" class="card-link link-purple" target="_blank">🔗 gsmr.com</a>
+    </div>
+
+    <div class="card t4-card">
+      <div class="card-name">🍏 Jeter Mountain Farm — Apple Picking</div>
+      <div class="card-address">📍 Hendersonville area, NC (~45 min from Asheville)</div>
+      <div class="card-desc">Late August marks the beginning of apple picking season in Henderson County — one of the most prolific apple-growing regions in the Eastern US. U-pick apples, farm store, and orchard experience. Toddlers love pulling apples off trees. Check the website for seasonal opening dates.</div>
+      <div class="card-meta">
+        <span class="badge badge-paid">U-pick pricing</span>
+        <span class="badge badge-drive">~45 min from Asheville</span>
+        <span class="badge badge-tip">Late August season starts!</span>
+      </div>
+      <a href="https://jeterfarm.com" class="card-link link-purple" target="_blank">🔗 jeterfarm.com</a>
+    </div>
+
+    <div class="card t4-card">
+      <div class="card-name">🌿 Warren Wilson College River Trails</div>
+      <div class="card-address">📍 701 Warren Wilson Rd, Swannanoa, NC 28778 (~20 min from AVL)</div>
+      <div class="card-desc">Beautiful and peaceful river access trails along the Swannanoa River at Warren Wilson College. Flat paths with some stroller-accessible sections. Serene natural setting, very quiet. Perfect for a calm nature morning with toddlers.</div>
+      <div class="card-meta">
+        <span class="badge badge-free">FREE · Public trail access</span>
+        <span class="badge badge-drive">~20 min from Asheville</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SECTION 6: COMMUNITY EVENTS ===== -->
+<section class="t3-section" id="events">
+  <div class="section-header">
+    <div class="section-icon">📅</div>
+    <div class="section-title">Community Events — July & August 2026</div>
+  </div>
+
+  <ul class="timeline">
+    <li>
+      <div class="tl-date">Jul 4<br>🇺🇸</div>
+      <div class="tl-content"><strong>Independence Day Block Party + Fireworks</strong> — Downtown Asheville. Free community celebration with fireworks after dark. <a href="https://exploreasheville.com" target="_blank">exploreasheville.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Jul 10 &amp; Aug 14<br>🎬</div>
+      <div class="tl-content"><strong>APR Movies in the Park</strong> — Pack Square Park, free outdoor movies at dusk. Bring blankets + snacks! <a href="https://www.avlrec.com" target="_blank">avlrec.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Jul 10<br>🐻</div>
+      <div class="tl-content"><strong>WNC Nature Center — Brews & Bears</strong> (5:30–8pm) — After-hours wildlife access, live music, food trucks, bear enrichment. All ages welcome. <a href="https://wildwnc.org" target="_blank">wildwnc.org</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Jul 11–12<br>🛍️</div>
+      <div class="tl-content"><strong>The Big Crafty</strong> — Harrah's Cherokee Center, Asheville. Maker market: ceramics, prints, jewelry + family atmosphere. Free Sunday entry. <a href="https://exploreasheville.com" target="_blank">exploreasheville.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Jul 12<br>🚂</div>
+      <div class="tl-content"><strong>Asheville Tourists "Bluey Night"</strong> — McCormick Field. Kids love running the bases on Sunday! <a href="https://www.milb.com/asheville" target="_blank">milb.com/asheville</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Jul 17 &amp; Aug 21<br>🎸</div>
+      <div class="tl-content"><strong>Downtown After 5 Concert Series</strong> — Pack Square Park, 5–9pm. Live music + food vendors. Free entry. Last one is Aug 21! <a href="https://exploreasheville.com" target="_blank">exploreasheville.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Jul 24<br>🦋</div>
+      <div class="tl-content"><strong>WNC Nature Center Moth Night</strong> (8:30pm) — Outdoor evening learning about moth ecology with interactive activities. Family-friendly! <a href="https://wildwnc.org" target="_blank">wildwnc.org</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Jul 30<br>🚂</div>
+      <div class="tl-content"><strong>Asheville Tourists "Harry Potter Night"</strong> — McCormick Field. Special theme night! Kids run the bases on Sundays. <a href="https://www.milb.com/asheville" target="_blank">milb.com/asheville</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Jul 30–Aug 1<br>🎶</div>
+      <div class="tl-content"><strong>Mountain Dance and Folk Festival</strong> — Downtown Asheville. Appalachian music + dance traditions. Free/low-cost entry. Family-friendly! <a href="https://exploreasheville.com" target="_blank">exploreasheville.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Jul 30 &amp; Aug 2<br>🫧</div>
+      <div class="tl-content"><strong>APR Foam Frenzy in the Park</strong> — Industrial foam machines! Swimsuits required. Check AVLREC.com for park. <a href="https://www.avlrec.com" target="_blank">avlrec.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Aug 1<br>🎪</div>
+      <div class="tl-content"><strong>APR First Saturday Playdate</strong> — Check AVLREC.com for location and registration. <a href="https://www.avlrec.com" target="_blank">avlrec.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Aug 7<br>🏊</div>
+      <div class="tl-content"><strong>APR Tiny Tykes Triathlon</strong> — Pack Square Park. Toddler-sized triathlon. Free! Ages 2–5. <a href="https://www.avlrec.com" target="_blank">avlrec.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Aug 8<br>🐝</div>
+      <div class="tl-content"><strong>Black Mountain Sourwood Festival</strong> — Downtown Black Mountain (~20 min). Honey tasting, crafts, family fun. Free entry! <a href="https://blackmountainnc.org" target="_blank">blackmountainnc.org</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Aug 8<br>🎒</div>
+      <div class="tl-content"><strong>APR Back to School Bash</strong> — Community center (check AVLREC.com for location). <a href="https://www.avlrec.com" target="_blank">avlrec.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Aug 14<br>🐻</div>
+      <div class="tl-content"><strong>WNC Nature Center — Brews & Bears</strong> (5:30–8pm) — Second installment! Bears, music, food trucks. <a href="https://wildwnc.org" target="_blank">wildwnc.org</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Aug 17 &amp; 31<br>🎨</div>
+      <div class="tl-content"><strong>APR Magnificent Messes</strong> — Most popular APR event! Messy outdoor sensory art. REGISTER IMMEDIATELY at AVLREC.com when window opens (30 days before)! <a href="https://www.avlrec.com" target="_blank">avlrec.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Every Friday 🥁</div>
+      <div class="tl-content"><strong>Asheville Drum Circle</strong> — Pritchard Park, downtown Asheville. Every Friday evening at dusk through October. Free, community, high-energy. Kids LOVE dancing. Bring a blanket! <a href="https://www.ashevilledrumcircle.com" target="_blank">ashevilledrumcircle.com</a></div>
+    </li>
+    <li>
+      <div class="tl-date">All Summer ⚾</div>
+      <div class="tl-content"><strong>Asheville Tourists Baseball</strong> — McCormick Field. $1 hot dogs on Fridays, kids run the bases on Sundays. Great family nights! <a href="https://www.milb.com/asheville" target="_blank">milb.com/asheville</a></div>
+    </li>
+    <li>
+      <div class="tl-date">Through Aug 21<br>🌳</div>
+      <div class="tl-content"><strong>NC Arboretum Discovery Camps</strong> — Week-long outdoor nature camps through August 21. <a href="https://www.ncarboretum.org" target="_blank">ncarboretum.org</a></div>
+    </li>
+  </ul>
+</section>
+
+<!-- ===== SECTION 7: VBS ===== -->
+<section class="vbs-section" id="vbs">
+  <div class="section-header">
+    <div class="section-icon">✝️</div>
+    <div class="section-title">Vacation Bible School (VBS) — Asheville Area 2026</div>
+  </div>
+
+  <div class="card-grid">
+
+    <div class="card vbs-card">
+      <div class="card-name">Trinity Baptist Church — "Junkyard Redemption" VBS</div>
+      <div class="card-address">📍 Asheville, NC</div>
+      <div class="card-desc">Fun-themed VBS with an industrial/creative theme. Open to PreK4 through rising 7th grade. Multi-day program with crafts, music, games, and Bible stories.</div>
+      <div class="card-meta">
+        <span class="badge badge-date">July 12–17, 2026</span>
+        <span class="badge badge-free">Free/Low Cost</span>
+        <span class="badge badge-ages">PreK4 – Rising 7th Grade</span>
+      </div>
+      <a href="https://tbcasheville.org" class="card-link link-red" target="_blank">🔗 tbcasheville.org</a>
+    </div>
+
+    <div class="card vbs-card">
+      <div class="card-name">Skyland United Methodist Church — VBS</div>
+      <div class="card-address">📍 Skyland / South Asheville area</div>
+      <div class="card-desc">Week-long VBS program at Skyland UMC. Great for families in the South Asheville area. Check their website for theme, age ranges, and registration details.</div>
+      <div class="card-meta">
+        <span class="badge badge-date">July 17–21, 2026</span>
+        <span class="badge badge-free">Free/Low Cost</span>
+      </div>
+      <a href="https://skylandumc.com" class="card-link link-red" target="_blank">🔗 skylandumc.com</a>
+    </div>
+
+    <div class="card vbs-card">
+      <div class="card-name">Lake Hills Church — "Illumination Station" VBS</div>
+      <div class="card-address">📍 Candler, NC (West Asheville area)</div>
+      <div class="card-desc">Science/light-themed VBS held in June. If you missed this year, bookmark for next summer! Candler-area families especially.</div>
+      <div class="card-meta">
+        <span class="badge badge-date">June 15–18, 2026 (PAST)</span>
+        <span class="badge badge-tip">Bookmark for 2027!</span>
+      </div>
+      <a href="https://lakehillslife.com" class="card-link link-red" target="_blank">🔗 lakehillslife.com</a>
+    </div>
+
+    <div class="card vbs-card">
+      <div class="card-name">Biltmore Church — "Adventure Week: Deep Sea Discovery"</div>
+      <div class="card-address">📍 Asheville area (multiple campuses)</div>
+      <div class="card-desc">Two-week VBS program at Biltmore Church with Family Nights. Ocean adventure theme. Massive church with high production quality VBS programs.</div>
+      <div class="card-meta">
+        <span class="badge badge-date">June 15–25, 2026 (PAST)</span>
+        <span class="badge badge-tip">Bookmark for 2027!</span>
+      </div>
+      <a href="https://biltmorechurch.com" class="card-link link-red" target="_blank">🔗 biltmorechurch.com</a>
+    </div>
+
+    <div class="card vbs-card">
+      <div class="card-name">Trinity Episcopal Church — VBS with Water Play Day</div>
+      <div class="card-address">📍 Asheville, NC</div>
+      <div class="card-desc">VBS for children ages 3 through rising 6th grade. Features a fun "water play day" on the final day! Smaller, more intimate program than the larger church options.</div>
+      <div class="card-meta">
+        <span class="badge badge-date">June 22–25, 2026 (PAST)</span>
+        <span class="badge badge-ages">Ages 3 – Rising 6th Grade</span>
+        <span class="badge badge-tip">Water Play Day finale!</span>
+      </div>
+      <a href="https://trinityasheville.org" class="card-link link-red" target="_blank">🔗 trinityasheville.org</a>
+    </div>
+
+    <div class="card vbs-card">
+      <div class="card-name">Central United Methodist Church — VBS</div>
+      <div class="card-address">📍 Central Asheville</div>
+      <div class="card-desc">Morning VBS program (9am–noon). Week-long Bible school with traditional programming. Check their website for age requirements.</div>
+      <div class="card-meta">
+        <span class="badge badge-date">June 15–19, 2026 (PAST)</span>
+        <span class="badge badge-tip">Morning format 9am–noon</span>
+      </div>
+      <a href="https://centralumc.org" class="card-link link-red" target="_blank">🔗 centralumc.org</a>
+    </div>
+
+  </div>
+
+  <div class="tip-box" style="background:#FCE4EC;color:#880E4F;border-radius:12px;padding:16px;margin-top:16px;font-size:0.85em;">
+    💡 <strong>VBS Planning Tip:</strong> Most Asheville-area churches announce VBS dates and open registration in March–May of each year. To catch 2027 VBS programs early, follow local churches on Facebook/Instagram and sign up for their email newsletters now! Check <a href="https://www.macaronikid.com/asheville" target="_blank" style="color:#880E4F;">macaronikid.com/asheville</a> for a community-curated VBS list each spring.
+  </div>
+</section>
+
+<!-- ===== SECTION 8: RESOURCES ===== -->
+<section id="resources">
+  <div class="section-header" style="color:#33691E;border-color:#33691E;">
+    <div class="section-icon">🔗</div>
+    <div class="section-title" style="color:#33691E;">Essential Asheville Family Resources</div>
+  </div>
+
+  <div class="card-grid">
+    <div class="card" style="border-left:5px solid #33691E;">
+      <div class="card-name">📅 AVLREC.com — APR Registration Portal</div>
+      <div class="card-desc">THE portal for registering all APR programs. Tiny Tykes, Magnificent Messes, Foam Frenzy, and all APR events are here. Set reminders for 30 days before each event!</div>
+      <a href="https://www.avlrec.com" class="card-link" style="background:#2E7D32;" target="_blank">🔗 avlrec.com · ☎️ 828-259-5800</a>
+    </div>
+    <div class="card" style="border-left:5px solid #1565C0;">
+      <div class="card-name">🌐 Explore Asheville Events Calendar</div>
+      <div class="card-desc">The official tourism site for Asheville with a searchable events calendar. Great for finding festivals, concerts, and seasonal events for families.</div>
+      <a href="https://www.exploreasheville.com/events" class="card-link link-blue" target="_blank">🔗 exploreasheville.com/events</a>
+    </div>
+    <div class="card" style="border-left:5px solid #E65100;">
+      <div class="card-name">👧 Macaroni Kid Asheville</div>
+      <div class="card-desc">The best local family events calendar for the Asheville area. Updated weekly with kids' events, camps, VBS listings, and activity guides. Bookmark this!</div>
+      <a href="https://www.macaronikid.com/asheville" class="card-link link-orange" target="_blank">🔗 macaronikid.com/asheville</a>
+    </div>
+    <div class="card" style="border-left:5px solid #1565C0;">
+      <div class="card-name">🏊 Asheville City Pools Info</div>
+      <div class="card-desc">Official pool schedule, admission, and closures for Asheville city pools. Check here for any weather-related closures before you go!</div>
+      <a href="https://ashevillecitypools.com" class="card-link link-blue" target="_blank">🔗 ashevillecitypools.com · ☎️ 828-348-4770</a>
+    </div>
+    <div class="card" style="border-left:5px solid #4A148C;">
+      <div class="card-name">🐻 WNC Nature Center</div>
+      <div class="card-desc">Native wildlife exhibits, Brews & Bears events, Moth Night, and more. One of the most beloved family attractions in WNC. Check the calendar for events!</div>
+      <a href="https://wildwnc.org" class="card-link link-purple" target="_blank">🔗 wildwnc.org · 75 Gashes Creek Rd</a>
+    </div>
+    <div class="card" style="border-left:5px solid #33691E;">
+      <div class="card-name">🌿 NC Arboretum</div>
+      <div class="card-desc">Beautiful gardens, Playing Woods, ecoEXPLORE program, and Discovery Camps for kids. Free for children. $12 parking fee. One of the most beautiful spots in Asheville.</div>
+      <a href="https://www.ncarboretum.org" class="card-link" style="background:#33691E;" target="_blank">🔗 ncarboretum.org · 100 Frederick Law Olmsted Way</a>
+    </div>
+    <div class="card" style="border-left:5px solid #E65100;">
+      <div class="card-name">📰 828newsNOW — Local News + Family Guides</div>
+      <div class="card-desc">Local WNC news site with regular summer guides, camp listings, and family activity roundups for the Asheville area.</div>
+      <a href="https://828newsnow.com" class="card-link link-orange" target="_blank">🔗 828newsnow.com</a>
+    </div>
+    <div class="card" style="border-left:5px solid #1565C0;">
+      <div class="card-name">⚾ Asheville Tourists Baseball</div>
+      <div class="card-desc">Minor league baseball at historic McCormick Field. $1 hot dogs on Fridays, kids run the bases on Sundays. Great family entertainment!</div>
+      <a href="https://www.milb.com/asheville" class="card-link link-blue" target="_blank">🔗 milb.com/asheville</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="footer-doc">
+  <h3>☀️ Have an AMAZING Summer, Mama! ☀️</h3>
+  <p>
+    All information current as of July 2026. Always verify event dates and locations directly with organizers before going.<br>
+    APR: <a href="https://www.avlrec.com">avlrec.com</a> · 828-259-5800 ·
+    Events: <a href="https://www.exploreasheville.com">exploreasheville.com</a> ·
+    Family guide: <a href="https://www.macaronikid.com/asheville">macaronikid.com/asheville</a> ·
+    Pools: <a href="https://ashevillecitypools.com">ashevillecitypools.com</a>
+  </p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Summer Adventure — August 2026 🌻</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sky:#4FC3F7; --sun:#FFD54F; --grass:#81C784; --berry:#F06292;
+    --plum:#CE93D8; --peach:#FFAB91; --mint:#80CBC4; --white:#FFFDF7;
+    --ink:#2D2D2D; --muted:#6B6B6B;
+    --t1:#E8F5E9; --t1b:#2E7D32; --t2:#FFF3E0; --t2b:#E65100;
+    --t3:#E3F2FD; --t3b:#1565C0; --t4:#F3E5F5; --t4b:#6A1B9A;
+    --home:#FFFDE7; --home-b:#F57F17;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Nunito',sans-serif; background:var(--white); color:var(--ink); padding:20px; }
+  @media print { body{padding:0;background:white;} .no-print{display:none;} .page{page-break-after:always;} }
+  .page { max-width:1100px; margin:0 auto 40px; background:white; border-radius:20px; overflow:hidden; box-shadow:0 4px 40px rgba(0,0,0,0.10); }
+  .page-header { background:linear-gradient(135deg,#26C6DA 0%,#81C784 40%,#FFB74D 80%,#F06292 100%); padding:28px 32px 20px; text-align:center; }
+  .page-header h1 { font-family:'Fredoka One',cursive; font-size:3em; color:white; text-shadow:3px 3px 0px rgba(0,0,0,0.15); letter-spacing:2px; }
+  .page-header .subtitle { font-size:1.1em; color:rgba(255,255,255,0.95); font-weight:700; margin-top:4px; }
+  .decorative-row { font-size:2em; margin-top:8px; }
+  .legend { display:flex; gap:8px; flex-wrap:wrap; padding:12px 24px; background:#FAFAFA; border-bottom:2px solid #F0F0F0; justify-content:center; }
+  .legend-item { display:flex; align-items:center; gap:6px; font-size:0.78em; font-weight:700; padding:4px 10px; border-radius:20px; }
+  .legend-dot { width:12px; height:12px; border-radius:50%; }
+  .cal-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:0; }
+  .day-header { background:#F5F5F5; text-align:center; padding:8px 4px; font-size:0.72em; font-weight:900; color:var(--muted); letter-spacing:1px; text-transform:uppercase; border-bottom:2px solid #E0E0E0; border-right:1px solid #E0E0E0; }
+  .day-cell { min-height:148px; border-right:1px solid #E8E8E8; border-bottom:1px solid #E8E8E8; padding:6px; vertical-align:top; position:relative; }
+  .day-cell.empty { background:#FAFAFA; }
+  .day-cell.rest { background:linear-gradient(135deg,#E8F5E9,#F1F8E9); }
+  .day-num { font-family:'Fredoka One',cursive; font-size:1.3em; color:var(--ink); line-height:1; }
+  .day-emoji { font-size:1.6em; margin:2px 0; display:block; }
+  .day-main { font-size:0.72em; font-weight:800; line-height:1.3; margin-bottom:3px; border-radius:6px; padding:3px 5px; }
+  .day-main a { color:inherit; text-decoration:none; border-bottom:1px dotted currentColor; }
+  .day-main a:hover { text-decoration:underline; }
+  .day-sub { font-size:0.66em; color:#555; line-height:1.3; margin-bottom:2px; }
+  .day-home { font-size:0.65em; background:var(--home); color:var(--home-b); border-radius:5px; padding:2px 5px; margin-top:3px; font-weight:700; line-height:1.3; }
+  .day-mom { font-size:0.60em; color:#9C27B0; font-style:italic; margin-top:2px; line-height:1.2; font-weight:600; }
+  .tier-tag { display:inline-block; font-size:0.58em; font-weight:900; padding:1px 5px; border-radius:10px; letter-spacing:0.5px; text-transform:uppercase; margin-bottom:2px; }
+  .t1{background:var(--t1);color:var(--t1b);} .t2{background:var(--t2);color:var(--t2b);}
+  .t3{background:var(--t3);color:var(--t3b);} .t4{background:var(--t4);color:var(--t4b);}
+  .rest-label { font-family:'Fredoka One',cursive; font-size:0.85em; color:var(--grass); text-align:center; margin-top:10px; }
+  .footer { background:linear-gradient(90deg,#26C6DA,#81C784); padding:12px 24px; text-align:center; font-size:0.8em; font-weight:700; color:white; }
+  .bts-banner { background:linear-gradient(135deg,#1565C0,#0D47A1); color:white; text-align:center; padding:10px 20px; font-size:0.85em; font-weight:800; }
+  .bts-banner a { color:#FFD54F; }
+</style>
+</head>
+<body>
+<div class="no-print" style="text-align:center;padding:12px;background:#E3F2FD;border-radius:12px;margin-bottom:20px;font-family:'Nunito',sans-serif;font-weight:700;">
+  🖨️ To print: File → Print → Landscape mode → "Fit to page"
+</div>
+
+<div class="page">
+  <div class="page-header">
+    <h1>🍎 August 2026 🍎</h1>
+    <div class="subtitle">Our Summer Adventure Calendar — Asheville, NC</div>
+    <div class="decorative-row">🌻 🐝 🌽 🦊 🌊 🌙 🍑</div>
+  </div>
+
+  <div class="bts-banner">
+    📚 Back-to-School Bash: Aug 8 at Community Center · NC Arboretum Discovery Camps through Aug 21 ·
+    <a href="https://www.ncarboretum.org" target="_blank">ncarboretum.org</a> ·
+    Registration: <a href="https://www.avlrec.com" target="_blank">AVLREC.com</a>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#81C784"></div> Tier 1 – Free/APR</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#FFB74D"></div> Tier 2 – Paid Venue</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#64B5F6"></div> Tier 3 – Community Event</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#BA68C8"></div> Tier 4 – Day Trip/Nature</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#FFF176"></div> At Home Activity</div>
+    <div class="legend-item">💜 Mom Wellness Moment</div>
+  </div>
+
+  <div class="cal-grid">
+    <div class="day-header">Sun</div>
+    <div class="day-header">Mon</div>
+    <div class="day-header">Tue</div>
+    <div class="day-header">Wed</div>
+    <div class="day-header">Thu</div>
+    <div class="day-header">Fri</div>
+    <div class="day-header">Sat</div>
+
+    <!-- Aug 1 = Saturday -->
+    <div class="day-cell empty"></div>
+    <div class="day-cell empty"></div>
+    <div class="day-cell empty"></div>
+    <div class="day-cell empty"></div>
+    <div class="day-cell empty"></div>
+    <div class="day-cell empty"></div>
+
+    <!-- Aug 1 (Sat) -->
+    <div class="day-cell">
+      <div class="day-num">1</div>
+      <span class="day-emoji">🌿</span>
+      <div class="tier-tag t4">Day Trip</div>
+      <div class="day-main t4"><a href="https://www.ashevillenc.gov/parks" target="_blank">🏞️ Hominy Creek River Park</a></div>
+      <div class="day-sub">Sandhill Rd, Asheville · River access + picnic area · Easy trail · Great wading spot for littles · Free!</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ Mountain Dance & Folk Festival (Aug 1 finale) Downtown AVL · Free admission!</div>
+    </div>
+
+    <!-- Week 6 -->
+    <!-- Aug 2 (Sun) -->
+    <div class="day-cell">
+      <div class="day-num">2</div>
+      <span class="day-emoji">🏖️</span>
+      <div class="tier-tag t4">Day Trip · BIG DAY!</div>
+      <div class="day-main t4"><a href="https://www.lakelure.com" target="_blank">🌊 Lake Lure Beach Day</a></div>
+      <div class="day-sub">Lake Lure, NC · ~45 min from Asheville · Sandy beach, swimming, boat rentals · Small admission · Iconic mountain lake!</div>
+      <div class="day-sub" style="color:#E65100;font-weight:700;">+ APR First Saturday Playdate today! Check AVLREC.com</div>
+    </div>
+
+    <!-- Aug 3 (Mon) -->
+    <div class="day-cell">
+      <div class="day-num">3</div>
+      <span class="day-emoji">🎪</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🎪 APR Tiny Tykes Play Date</a></div>
+      <div class="day-sub">Stephens-Lee or Southside Center · Indoor gym play — balls, mats, climbing tunnels · Ages 0–5 · FREE! · Register AVLREC.com</div>
+      <div class="day-sub" style="font-size:0.67em;color:#2E7D32;font-weight:700;">💡 Register at AVLREC.com 30 days before the event date. It fills fast! Call 828-259-5800 to ask about walk-ins.</div>
+    </div>
+
+    <!-- Aug 4 (Tue) — Murphy-Oakley replaces Carrier -->
+    <div class="day-cell">
+      <div class="day-num">4</div>
+      <span class="day-emoji">🛝</span>
+      <div class="tier-tag t1">Free · Inclusive!</div>
+      <div class="day-main t1"><a href="https://www.ashevillenc.gov/parks" target="_blank">🎡 Murphy-Oakley Park</a></div>
+      <div class="day-sub">715 Fairview Rd · Asheville's ALL-ABILITIES inclusive playground · Fully fenced · Rubberized surface · Musical play · Serenity spot for caregivers</div>
+      <div class="day-sub" style="color:#2E7D32;font-weight:700;">💡 Plan for morning — limited shade, bring sunscreen & hats!</div>
+    </div>
+
+    <!-- Aug 5 (Wed) -->
+    <div class="day-cell">
+      <div class="day-num">5</div>
+      <span class="day-emoji">🦘</span>
+      <div class="tier-tag t2">Paid · Toddler Zone</div>
+      <div class="day-main t2"><a href="https://www.skyzone.com/asheville" target="_blank">🏃 Sky Zone Trampoline Park</a></div>
+      <div class="day-sub">1836 Hendersonville Rd · "Little Jumpers" morning hours for toddlers · Under 6 section · Check skyzone.com/asheville for AM schedule</div>
+    </div>
+
+    <!-- Aug 6 (Thu) -->
+    <div class="day-cell">
+      <div class="day-num">6</div>
+      <span class="day-emoji">🌳</span>
+      <div class="tier-tag t1">Free</div>
+      <div class="day-main t1"><a href="https://www.ashevillenc.gov/parks" target="_blank">🌿 Kenilworth Park</a></div>
+      <div class="day-sub">Kenilworth neighborhood · Open grassy field, shaded benches, toddler-friendly playground · Quiet & relaxing · Great for picnic</div>
+    </div>
+
+    <!-- Aug 7 (Fri) -->
+    <div class="day-cell">
+      <div class="day-num">7</div>
+      <span class="day-emoji">🏊</span>
+      <div class="tier-tag t3">Free · APR Event</div>
+      <div class="day-main t3"><a href="https://www.avlrec.com" target="_blank">🏊 APR Tiny Tykes Triathlon</a></div>
+      <div class="day-sub">Pack Square Park · Fun toddler triathlon event — running, biking, & splash play · Free · Check AVLREC.com for start time · Ages 2–5</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ Asheville Drum Circle at Pritchard Park tonight at dusk!</div>
+    </div>
+
+    <!-- Aug 8 (Sat) -->
+    <div class="day-cell">
+      <div class="day-num">8</div>
+      <span class="day-emoji">🍦</span>
+      <div class="tier-tag t4">Community Day Trip</div>
+      <div class="day-main t4"><a href="https://blackmountainnc.org" target="_blank">🐝 Black Mountain Sourwood Festival</a></div>
+      <div class="day-sub">Downtown Black Mountain · ~20 min from Asheville · Honey tasting, crafts, family activities · Free entry · Fun small-town outing!</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ APR Back to School Bash today!</div>
+    </div>
+
+    <!-- Week 7 -->
+    <!-- Aug 9 (Sun) -->
+    <div class="day-cell">
+      <div class="day-num">9</div>
+      <span class="day-emoji">🌊</span>
+      <div class="tier-tag t4">Day Trip · Hike</div>
+      <div class="day-main t4"><a href="https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48488" target="_blank">🏔️ Graveyard Fields Lower Falls</a></div>
+      <div class="day-sub">Blue Ridge Pkwy milepost 418.8 · Easy 1.5mi trail · 60ft waterfall + wading pool · Pack lunch + water shoes · NO STROLLERS (carrier needed)</div>
+      <div class="day-sub" style="color:#C62828;font-weight:700;">⚠️ Hominy Valley County Pool closes today (Aug 9)!</div>
+    </div>
+
+    <!-- Aug 10 (Mon) -->
+    <div class="day-cell">
+      <div class="day-num">10</div>
+      <span class="day-emoji">🎡</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🎡 APR Park Hop Adventures</a></div>
+      <div class="day-sub">Mobile toddler play at rotating city parks · Check AVLREC.com or call 828-259-5800 for today's park location · Ages 2–5</div>
+    </div>
+
+    <!-- Aug 11 (Tue) -->
+    <div class="day-cell">
+      <div class="day-num">11</div>
+      <span class="day-emoji">💦</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">💦 APR Toddler Takeover</a></div>
+      <div class="day-sub">Rotates city parks · Ages 2–5 · Organized play stations set up just for toddlers · Register or check in at AVLREC.com</div>
+    </div>
+
+    <!-- Aug 12 (Wed) -->
+    <div class="day-cell">
+      <div class="day-num">12</div>
+      <span class="day-emoji">🏠</span>
+      <div class="tier-tag t2">Paid · Fan Favorite!</div>
+      <div class="day-main t2"><a href="https://mountainplaylodge.com" target="_blank">🎪 Mountain Play Lodge (2nd Visit!)</a></div>
+      <div class="day-sub">3389 Hendersonville Rd, Arden · Indoor soft play, slides, mini-town · Usually a toddler favorite by now — they know the layout! Ages 0–7</div>
+    </div>
+
+    <!-- Aug 13 (Thu) -->
+    <div class="day-cell">
+      <div class="day-num">13</div>
+      <span class="day-emoji">🎣</span>
+      <div class="tier-tag t1">Free · County Park</div>
+      <div class="day-main t1"><a href="https://www.buncombecounty.org/parks" target="_blank">🌿 Lake Julian Park</a></div>
+      <div class="day-sub">4 Julian Lane, Arden · Open fields, fishing pier, picnic pavilion · No swimming in lake · But beautiful grounds + kids love the ducks!</div>
+    </div>
+
+    <!-- Aug 14 (Fri) -->
+    <div class="day-cell">
+      <div class="day-num">14</div>
+      <span class="day-emoji">🐻</span>
+      <div class="tier-tag t3">Ticketed · Evening Event</div>
+      <div class="day-main t3"><a href="https://wildwnc.org" target="_blank">🐻 WNC Nature Center Brews & Bears</a></div>
+      <div class="day-sub">75 Gashes Creek Rd · 5:30–8pm · After-hours wildlife access, live music, food trucks, bear enrichment (popsicles!) · Tickets at wildwnc.org · ALL AGES</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ APR Movies in the Park tonight! Pack Square · Check AVLREC.com</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ Downtown After 5 Concert! Pack Square Park</div>
+    </div>
+
+    <!-- Aug 15 (Sat) -->
+    <div class="day-cell">
+      <div class="day-num">15</div>
+      <span class="day-emoji">🦬</span>
+      <div class="tier-tag t4">Day Trip · Unique!</div>
+      <div class="day-main t4"><a href="https://www.drkingsfarm.com" target="_blank">🦬 Dr. King's Farm / Bison Tour</a></div>
+      <div class="day-sub">Call ahead to confirm tour times · Bison + farm animals · Unique WNC experience · Kids are amazed! · Check website for seasonal hours</div>
+    </div>
+
+    <!-- Week 8 -->
+    <!-- Aug 16 (Sun) -->
+    <div class="day-cell">
+      <div class="day-num">16</div>
+      <span class="day-emoji">🌊</span>
+      <div class="tier-tag t4">Day Trip · Classic!</div>
+      <div class="day-main t4"><a href="https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48470" target="_blank">🌊 Looking Glass Falls & Sliding Rock</a></div>
+      <div class="day-sub">Pisgah National Forest · Looking Glass: roadside waterfall · Sliding Rock: natural waterslide ($5/car) · Lifeguards on duty at Sliding Rock in summer · Water shoes a must!</div>
+    </div>
+
+    <!-- Aug 17 (Mon) -->
+    <div class="day-cell">
+      <div class="day-num">17</div>
+      <span class="day-emoji">🎨</span>
+      <div class="tier-tag t1">Free · APR ⭐</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🎨 APR Magnificent Messes</a></div>
+      <div class="day-sub">Messy sensory art: mud, paint, bubbles, slime · Cleanup done ON-SITE — they hose everyone down! · Ages 0–6 · Wear old clothes & swimsuit! · Register AVLREC.com</div>
+      <div class="day-sub" style="font-size:0.67em;color:#2E7D32;font-weight:700;">💡 This is one of the most popular APR events all summer — register the MOMENT the window opens (30 days before)!</div>
+    </div>
+
+    <!-- Aug 18 (Tue) -->
+    <div class="day-cell">
+      <div class="day-num">18</div>
+      <span class="day-emoji">🛝</span>
+      <div class="tier-tag t1">Free</div>
+      <div class="day-main t1"><a href="https://www.ashevillenc.gov/parks" target="_blank">🎠 Tempie Avery Montford Center</a></div>
+      <div class="day-sub">34 Pearson Dr · Shaded playground + beautiful community garden · Cool spot for toddlers on a hot August day · Bring bubbles!</div>
+    </div>
+
+    <!-- Aug 19 (Wed) -->
+    <div class="day-cell">
+      <div class="day-num">19</div>
+      <span class="day-emoji">🔬</span>
+      <div class="tier-tag t2">Paid · STEM Day!</div>
+      <div class="day-main t2"><a href="https://handsonwnc.org" target="_blank">🧪 Hands On! Children's Museum</a></div>
+      <div class="day-sub">318 N Main St, Hendersonville · LEGO ramp, pretend grocery, water table, STEM exhibits · ~30 min drive · Worth every mile! Ages 0–10</div>
+    </div>
+
+    <!-- Aug 20 (Thu) -->
+    <div class="day-cell">
+      <div class="day-num">20</div>
+      <span class="day-emoji">✂️</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">✂️ APR Crafty Kids</a></div>
+      <div class="day-sub">Guided crafts for toddlers at community center · Check AVLREC.com for location · Register 30 days before · 828-259-5800</div>
+    </div>
+
+    <!-- Aug 21 (Fri) -->
+    <div class="day-cell">
+      <div class="day-num">21</div>
+      <span class="day-emoji">🥁</span>
+      <div class="tier-tag t3">Free · Community</div>
+      <div class="day-main t3"><a href="https://www.ashevilledrumcircle.com" target="_blank">🥁 Asheville Drum Circle</a></div>
+      <div class="day-sub">Pritchard Park, downtown · Every Friday at dusk · Free! · Bring a towel, snacks · Kids LOVE dancing · Last big summer drum circle!</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ Downtown After 5 Concert tonight! Pack Square · Last one of summer!</div>
+    </div>
+
+    <!-- Aug 22 (Sat) -->
+    <div class="day-cell">
+      <div class="day-num">22</div>
+      <span class="day-emoji">🦇</span>
+      <div class="tier-tag t4">Day Trip · Adventure!</div>
+      <div class="day-main t4"><a href="https://linvillecaverns.com" target="_blank">🕌 Linville Caverns</a></div>
+      <div class="day-sub">US-221, Marion, NC · ~1 hr drive · Underground cave tour · 52°F inside year-round — bring a sweater! · Ages 4+ most engaged · Buy tickets at linvillecaverns.com</div>
+    </div>
+
+    <!-- Week 9 -->
+    <!-- Aug 23 (Sun) -->
+    <div class="day-cell">
+      <div class="day-num">23</div>
+      <span class="day-emoji">🍎</span>
+      <div class="tier-tag t4">Day Trip · Seasonal!</div>
+      <div class="day-main t4"><a href="https://jeterfarm.com" target="_blank">🍏 Jeter Mountain Farm (Apple Picking)</a></div>
+      <div class="day-sub">Hendersonville area · Late August = early apple season starts! · U-pick + farm store · 45 min drive · Check jeterfarm.com for seasonal hours · Toddler fave!</div>
+    </div>
+
+    <!-- Aug 24 (Mon) -->
+    <div class="day-cell">
+      <div class="day-num">24</div>
+      <span class="day-emoji">🛝</span>
+      <div class="tier-tag t1">Free · Inclusive!</div>
+      <div class="day-main t1"><a href="https://www.ashevillenc.gov/parks" target="_blank">🎡 Murphy-Oakley Park</a></div>
+      <div class="day-sub">715 Fairview Rd · All-abilities inclusive playground · Fully fenced + rubberized surface · Musical instruments, spinning, slides · Serenity spot for caregivers too 💜</div>
+    </div>
+
+    <!-- Aug 25 (Tue) -->
+    <div class="day-cell">
+      <div class="day-num">25</div>
+      <span class="day-emoji">📚</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">📚 APR Fall Play & Learn Open Play</a></div>
+      <div class="day-sub">Fall session preview + open registration begins · Check AVLREC.com for details · Start planning fall activities! 828-259-5800</div>
+    </div>
+
+    <!-- Aug 26 (Wed) -->
+    <div class="day-cell">
+      <div class="day-num">26</div>
+      <span class="day-emoji">🌋</span>
+      <div class="tier-tag t2">Paid · Science!</div>
+      <div class="day-main t2"><a href="https://www.ashevillemuseumofscience.org" target="_blank">🌋 Asheville Museum of Science (AMOS)</a></div>
+      <div class="day-sub">43 Patton Ave, downtown AVL · Hands-on STEAM for all ages · Minerals, fossils, geology · Small museum = great for toddler attention spans · Check ashevillemuseumofscience.org</div>
+    </div>
+
+    <!-- Aug 27 (Thu) -->
+    <div class="day-cell">
+      <div class="day-num">27</div>
+      <span class="day-emoji">🎯</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🎪 APR Tiny Tykes Play Date</a></div>
+      <div class="day-sub">End-of-summer Tiny Tykes celebration! · Stephens-Lee or Southside Center · Indoor gym play · Register at AVLREC.com · One of the last summer sessions!</div>
+      <div class="day-sub" style="font-size:0.67em;color:#2E7D32;font-weight:700;">💡 What is Tiny Tykes? Indoor gym: mats, soft balls, tunnels, balance beams. FREE for registered participants. Sign up at AVLREC.com!</div>
+    </div>
+
+    <!-- Aug 28 (Fri) -->
+    <div class="day-cell">
+      <div class="day-num">28</div>
+      <span class="day-emoji">💦</span>
+      <div class="tier-tag t3">Free · Community</div>
+      <div class="day-main t3"><a href="https://www.ashevillenc.gov/parks" target="_blank">💧 Splasheville — Last Hurrah!</a></div>
+      <div class="day-sub">Pack Square Park · 9am–8:30pm · Summer is almost over — one more splash! · Free · Bring the whole crew!</div>
+      <div class="day-sub" style="color:#1565C0;font-weight:700;">+ Asheville Drum Circle tonight at Pritchard Park!</div>
+    </div>
+
+    <!-- Aug 29 (Sat) -->
+    <div class="day-cell rest">
+      <div class="day-num">29</div>
+      <span class="day-emoji">🎉</span>
+      <div class="rest-label">🌟 Summer Wrap Party!<br>YOU DID IT MAMA!</div>
+      <div class="day-sub" style="text-align:center;margin-top:4px;">Celebrate with your littles! Ice cream + backyard fun. 🍦🎈</div>
+    </div>
+
+    <!-- Aug 30 (Sun) -->
+    <div class="day-cell">
+      <div class="day-num">30</div>
+      <span class="day-emoji">🌿</span>
+      <div class="tier-tag t1">Free · APR</div>
+      <div class="day-main t1"><a href="https://www.avlrec.com" target="_blank">🎨 APR Magnificent Messes #2</a></div>
+      <div class="day-sub">Messy sensory art — mud, paint, bubbles! · Final session of summer · Swimsuits + old clothes · Cleanup on-site · Register AVLREC.com</div>
+    </div>
+
+    <!-- Aug 31 (Mon) -->
+    <div class="day-cell">
+      <div class="day-num">31</div>
+      <span class="day-emoji">🌅</span>
+      <div class="tier-tag t1">Free · Nature</div>
+      <div class="day-main t1"><a href="https://www.ncarboretum.org" target="_blank">🌸 NC Arboretum — Playing Woods</a></div>
+      <div class="day-sub">100 Frederick Law Olmsted Way · Free for kids! · Playing Woods nature discovery area · Accessible paths · ecoEXPLORE program · Perfect final summer morning</div>
+    </div>
+
+  </div><!-- end cal-grid -->
+
+  <div class="footer">
+    🍂 Summer's end! Register fall APR programs at <strong>AVLREC.com</strong> · Nature Center: <strong>wildwnc.org</strong> · Museum: <strong>handsonwnc.org</strong> · Events: <strong>exploreasheville.com</strong> · Family guide: <strong>macaronikid.com/asheville</strong>
+  </div>
+</div><!-- end page -->
+
+</body>
+</html>
